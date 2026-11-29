@@ -1,18 +1,18 @@
 {
   "area": "linwood",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceMax": "2026-11-23",
-  "generatedAt": "2026-11-28T18:59:55.694Z",
+  "generatedAt": "2026-11-29T19:25:05.737Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3629,
-  "requests30": 159,
-  "requests90": 699,
+  "total": 3625,
+  "requests30": 150,
+  "requests90": 682,
   "counts": {
-    "open": 637,
-    "resolved": 2774,
+    "open": 635,
+    "resolved": 2772,
     "canceled": 218
   },
-  "openOver60": 494,
+  "openOver60": 499,
   "types": [
     {
       "type": "Property Violations",
@@ -37,9 +37,9 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 384,
+      "count": 383,
       "medianDays": 6,
-      "closedSample": 303,
+      "closedSample": 302,
       "cityMedianDays": 5
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "type": "Trash Cart Program",
-      "count": 123,
+      "count": 121,
       "medianDays": 8,
       "closedSample": 97,
       "cityMedianDays": 9
@@ -72,9 +72,9 @@
     },
     {
       "type": "Sewer and Stormwater",
-      "count": 100,
+      "count": 99,
       "medianDays": 2,
-      "closedSample": 93,
+      "closedSample": 92,
       "cityMedianDays": 3
     },
     {
@@ -445,12 +445,12 @@
   ],
   "channels": [
     {
-      "name": "Mobile app",
-      "count": 868
+      "name": "Phone",
+      "count": 1956
     },
     {
-      "name": "Phone",
-      "count": 1957
+      "name": "Mobile app",
+      "count": 865
     },
     {
       "name": "Other / not specified",

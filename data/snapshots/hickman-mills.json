@@ -1,18 +1,18 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceMax": "2026-11-23",
-  "generatedAt": "2026-11-28T18:59:57.823Z",
+  "generatedAt": "2026-11-29T19:25:07.637Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
   "total": 1098,
-  "requests30": 56,
+  "requests30": 49,
   "requests90": 224,
   "counts": {
     "open": 168,
     "resolved": 887,
     "canceled": 43
   },
-  "openOver60": 119,
+  "openOver60": 122,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
