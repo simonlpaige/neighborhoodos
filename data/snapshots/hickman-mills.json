@@ -1,60 +1,67 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-11-29",
-  "sourceMax": "2026-11-23",
-  "generatedAt": "2026-11-29T19:25:07.637Z",
+  "asOf": "2026-11-30",
+  "sourceMax": "2026-11-30",
+  "generatedAt": "2026-12-01T00:09:30.264Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1098,
-  "requests30": 49,
-  "requests90": 224,
+  "total": 1113,
+  "requests30": 65,
+  "requests90": 236,
   "counts": {
-    "open": 168,
-    "resolved": 887,
-    "canceled": 43
+    "open": 169,
+    "resolved": 899,
+    "canceled": 45
   },
   "openOver60": 122,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 216,
+      "count": 218,
       "medianDays": 2,
-      "closedSample": 213,
+      "closedSample": 217,
       "cityMedianDays": 1
     },
     {
       "type": "Animal Services",
-      "count": 195,
+      "count": 198,
       "medianDays": 1,
       "closedSample": 152,
       "cityMedianDays": 0
     },
     {
       "type": "Property Violations",
-      "count": 142,
+      "count": 143,
       "medianDays": 6,
-      "closedSample": 48,
+      "closedSample": 49,
       "cityMedianDays": 12
     },
     {
       "type": "A Pothole",
-      "count": 66,
+      "count": 68,
       "medianDays": 6,
-      "closedSample": 63,
+      "closedSample": 65,
       "cityMedianDays": 5
     },
     {
       "type": "Healthy Homes",
       "count": 57,
       "medianDays": 10,
-      "closedSample": 56,
+      "closedSample": 57,
       "cityMedianDays": 9
     },
     {
       "type": "Illegal Dumping",
-      "count": 52,
+      "count": 54,
       "medianDays": 4,
-      "closedSample": 45,
-      "cityMedianDays": 5
+      "closedSample": 47,
+      "cityMedianDays": 6
+    },
+    {
+      "type": "Water Service",
+      "count": 41,
+      "medianDays": 2,
+      "closedSample": 35,
+      "cityMedianDays": 2
     },
     {
       "type": "Sewer and Stormwater",
@@ -78,17 +85,10 @@
       "cityMedianDays": 4
     },
     {
-      "type": "Water Service",
-      "count": 37,
-      "medianDays": 2,
-      "closedSample": 35,
-      "cityMedianDays": 2
-    },
-    {
       "type": "Street Maintenance",
-      "count": 34,
-      "medianDays": 10.5,
-      "closedSample": 24,
+      "count": 35,
+      "medianDays": 6,
+      "closedSample": 25,
       "cityMedianDays": 15
     },
     {
@@ -103,7 +103,7 @@
       "count": 16,
       "medianDays": 17,
       "closedSample": 10,
-      "cityMedianDays": 22
+      "cityMedianDays": 21.5
     },
     {
       "type": "Vehicles and Parking",
@@ -137,7 +137,7 @@
       "type": "Streetlights",
       "count": 11,
       "medianDays": 1,
-      "closedSample": 10,
+      "closedSample": 11,
       "cityMedianDays": 1
     },
     {
@@ -391,12 +391,12 @@
     },
     {
       "month": "2026-11",
-      "count": 49,
+      "count": 65,
       "types": {
-        "Trash  Recycling  Bulky Services": 10,
-        "Animal Services": 9,
-        "Property Violations": 6,
-        "A Pothole": 3,
+        "Trash  Recycling  Bulky Services": 12,
+        "Animal Services": 13,
+        "Property Violations": 7,
+        "A Pothole": 5,
         "Healthy Homes": 2
       }
     }
@@ -404,15 +404,15 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 631
+      "count": 637
     },
     {
       "name": "Other / not specified",
-      "count": 203
+      "count": 204
     },
     {
       "name": "Mobile app",
-      "count": 264
+      "count": 272
     }
   ],
   "stuck": [
@@ -1162,20 +1162,20 @@
     },
     {
       "month": "2026-11",
-      "count": 49,
+      "count": 65,
       "types": {
-        "Animal Services": 9,
-        "A Pothole": 3,
+        "Animal Services": 13,
+        "A Pothole": 5,
         "Other": 7,
         "Healthy Homes": 2,
-        "Illegal Dumping": 6,
-        "Property Violations": 6,
+        "Illegal Dumping": 8,
+        "Property Violations": 7,
         "Sewer and Stormwater": 1,
         "Solid Waste Services": 1,
-        "Street Maintenance": 2,
+        "Street Maintenance": 3,
         "Trash Cart Program": 1,
-        "Trash  Recycling  Bulky Services": 10,
-        "Water Service": 1
+        "Trash  Recycling  Bulky Services": 12,
+        "Water Service": 5
       }
     }
   ]
