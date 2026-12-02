@@ -1,18 +1,18 @@
 {
   "area": "linwood",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-02",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-01T00:09:28.360Z",
+  "generatedAt": "2026-12-02T09:08:26.931Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3669,
-  "requests30": 193,
-  "requests90": 714,
+  "total": 3659,
+  "requests30": 186,
+  "requests90": 692,
   "counts": {
     "open": 600,
-    "resolved": 2851,
+    "resolved": 2841,
     "canceled": 218
   },
-  "openOver60": 454,
+  "openOver60": 455,
   "types": [
     {
       "type": "Property Violations",
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 537,
+      "count": 534,
       "medianDays": 0,
-      "closedSample": 415,
+      "closedSample": 412,
       "cityMedianDays": 0
     },
     {
@@ -37,16 +37,16 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 387,
+      "count": 386,
       "medianDays": 7,
-      "closedSample": 361,
+      "closedSample": 360,
       "cityMedianDays": 6
     },
     {
       "type": "Water Service",
-      "count": 152,
+      "count": 150,
       "medianDays": 2,
-      "closedSample": 144,
+      "closedSample": 142,
       "cityMedianDays": 2
     },
     {
@@ -54,20 +54,20 @@
       "count": 122,
       "medianDays": 8,
       "closedSample": 97,
-      "cityMedianDays": 9
+      "cityMedianDays": 8
     },
     {
       "type": "Trees City Row",
-      "count": 108,
+      "count": 107,
       "medianDays": 2,
-      "closedSample": 89,
+      "closedSample": 88,
       "cityMedianDays": 4
     },
     {
       "type": "Vehicles and Parking",
-      "count": 104,
+      "count": 103,
       "medianDays": 6,
-      "closedSample": 104,
+      "closedSample": 103,
       "cityMedianDays": 6
     },
     {
@@ -96,7 +96,7 @@
       "count": 90,
       "medianDays": 10,
       "closedSample": 76,
-      "cityMedianDays": 10
+      "cityMedianDays": 11
     },
     {
       "type": "A Pothole",
@@ -113,18 +113,18 @@
       "cityMedianDays": 1
     },
     {
-      "type": "Street Maintenance",
-      "count": 46,
-      "medianDays": 4,
-      "closedSample": 41,
-      "cityMedianDays": 15
-    },
-    {
       "type": "Land Bank Issues",
       "count": 46,
       "medianDays": 18.5,
       "closedSample": 32,
       "cityMedianDays": 12
+    },
+    {
+      "type": "Street Maintenance",
+      "count": 45,
+      "medianDays": 5,
+      "closedSample": 40,
+      "cityMedianDays": 15
     },
     {
       "type": "Sidewalks and Curbs",
@@ -156,9 +156,9 @@
     },
     {
       "type": "Streetlights",
-      "count": 29,
+      "count": 28,
       "medianDays": 1,
-      "closedSample": 29,
+      "closedSample": 28,
       "cityMedianDays": 1
     },
     {
@@ -187,7 +187,7 @@
       "count": 22,
       "medianDays": 0,
       "closedSample": 5,
-      "cityMedianDays": 31.5
+      "cityMedianDays": 30.5
     },
     {
       "type": "Tents or Sleeping Structures",
@@ -222,7 +222,7 @@
       "count": 10,
       "medianDays": 7,
       "closedSample": 3,
-      "cityMedianDays": 3
+      "cityMedianDays": 2
     },
     {
       "type": "311 Research and Investigation",
@@ -310,17 +310,6 @@
     }
   ],
   "trend": [
-    {
-      "month": "2025-12",
-      "count": 262,
-      "types": {
-        "Property Violations": 31,
-        "Animal Services": 60,
-        "Trash  Recycling  Bulky Services": 35,
-        "Illegal Dumping": 27,
-        "Water Service": 19
-      }
-    },
     {
       "month": "2026-01",
       "count": 255,
@@ -441,20 +430,31 @@
         "Illegal Dumping": 20,
         "Water Service": 8
       }
+    },
+    {
+      "month": "2026-12",
+      "count": 0,
+      "types": {
+        "Property Violations": 0,
+        "Animal Services": 0,
+        "Trash  Recycling  Bulky Services": 0,
+        "Illegal Dumping": 0,
+        "Water Service": 0
+      }
     }
   ],
   "channels": [
     {
       "name": "Phone",
-      "count": 1981
-    },
-    {
-      "name": "Mobile app",
-      "count": 872
+      "count": 1974
     },
     {
       "name": "Other / not specified",
       "count": 816
+    },
+    {
+      "name": "Mobile app",
+      "count": 869
     }
   ],
   "stuck": [
@@ -468,39 +468,6 @@
   "privacy": "No household complaint locations, resident names, free text, coordinates, or individual animal / encampment records are published. Stuck list contains allowlisted public infrastructure only, rounded to a block.",
   "method": "Resolved and canceled are separate. Closure medians use resolved records with a closure date and nonnegative duration, among requests opened in this window. They exclude still-open requests and do not estimate how long an open request will take. City comparison uses the same opening window and status rules. Unlocated records cannot be assigned to a neighborhood.",
   "history": [
-    {
-      "month": "2023-11",
-      "count": 220,
-      "types": {
-        "311 Research and Investigation": 3,
-        "Animal Services": 10,
-        "Other": 7,
-        "Dangerous Buildings": 2,
-        "Health Code Violations": 1,
-        "Healthy Homes": 8,
-        "Illegal Dumping": 24,
-        "Land Bank Issues": 3,
-        "Parks and Recreation": 1,
-        "Property Violations": 33,
-        "Recycling Cart Program": 3,
-        "Right-of-Way / Inspections": 2,
-        "Sewer and Stormwater": 8,
-        "Sidewalks and Curbs": 6,
-        "Snow": 1,
-        "Solid Waste Services": 13,
-        "Street Cleaning / Sweeping": 1,
-        "Streetlights": 3,
-        "Street Maintenance": 7,
-        "Traffic Calming or Concerns": 1,
-        "Traffic Signals": 1,
-        "Traffic Signs and Street Markings": 5,
-        "Trash / Recycling / Bulky Services": 54,
-        "Trees City Row": 2,
-        "Vehicles and Parking": 7,
-        "Water Service": 13,
-        "Zoning and Permits": 1
-      }
-    },
     {
       "month": "2023-12",
       "count": 187,

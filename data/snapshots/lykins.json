@@ -1,45 +1,45 @@
 {
   "area": "lykins",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-02",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-01T00:09:29.489Z",
+  "generatedAt": "2026-12-02T09:08:30.181Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2122,
-  "requests30": 129,
-  "requests90": 447,
+  "total": 2114,
+  "requests30": 117,
+  "requests90": 436,
   "counts": {
     "open": 391,
-    "resolved": 1583,
-    "canceled": 148
+    "resolved": 1579,
+    "canceled": 144
   },
-  "openOver60": 292,
+  "openOver60": 294,
   "types": [
     {
       "type": "Property Violations",
-      "count": 419,
-      "medianDays": 51.5,
-      "closedSample": 178,
+      "count": 418,
+      "medianDays": 52,
+      "closedSample": 177,
       "cityMedianDays": 12
     },
     {
       "type": "Animal Services",
-      "count": 319,
+      "count": 317,
       "medianDays": 0,
-      "closedSample": 255,
+      "closedSample": 254,
       "cityMedianDays": 0
     },
     {
       "type": "Illegal Dumping",
-      "count": 313,
+      "count": 310,
       "medianDays": 4,
       "closedSample": 268,
       "cityMedianDays": 6
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 205,
+      "count": 204,
       "medianDays": 1,
-      "closedSample": 202,
+      "closedSample": 201,
       "cityMedianDays": 1
     },
     {
@@ -54,7 +54,7 @@
       "count": 75,
       "medianDays": 10,
       "closedSample": 58,
-      "cityMedianDays": 9
+      "cityMedianDays": 8
     },
     {
       "type": "Water Service",
@@ -82,7 +82,7 @@
       "count": 49,
       "medianDays": 14.5,
       "closedSample": 36,
-      "cityMedianDays": 10
+      "cityMedianDays": 11
     },
     {
       "type": "Solid Waste Services",
@@ -148,18 +148,18 @@
       "cityMedianDays": 21.5
     },
     {
-      "type": "Parks and Recreation",
-      "count": 19,
-      "medianDays": 3,
-      "closedSample": 17,
-      "cityMedianDays": 4
-    },
-    {
       "type": "Streetlights",
       "count": 19,
       "medianDays": 1,
       "closedSample": 19,
       "cityMedianDays": 1
+    },
+    {
+      "type": "Parks and Recreation",
+      "count": 18,
+      "medianDays": 3,
+      "closedSample": 16,
+      "cityMedianDays": 4
     },
     {
       "type": "Healthy Homes",
@@ -173,7 +173,7 @@
       "count": 14,
       "medianDays": 78,
       "closedSample": 5,
-      "cityMedianDays": 31.5
+      "cityMedianDays": 30.5
     },
     {
       "type": "Sidewalks and Curbs",
@@ -229,7 +229,7 @@
       "count": 4,
       "medianDays": 5,
       "closedSample": 3,
-      "cityMedianDays": 3
+      "cityMedianDays": 2
     },
     {
       "type": "Traffic Calming or Concerns",
@@ -275,17 +275,6 @@
     }
   ],
   "trend": [
-    {
-      "month": "2025-12",
-      "count": 115,
-      "types": {
-        "Property Violations": 10,
-        "Animal Services": 23,
-        "Illegal Dumping": 13,
-        "Trash  Recycling  Bulky Services": 10,
-        "Trees City Row": 4
-      }
-    },
     {
       "month": "2026-01",
       "count": 149,
@@ -406,20 +395,31 @@
         "Trash  Recycling  Bulky Services": 11,
         "Trees City Row": 1
       }
+    },
+    {
+      "month": "2026-12",
+      "count": 0,
+      "types": {
+        "Property Violations": 0,
+        "Animal Services": 0,
+        "Illegal Dumping": 0,
+        "Trash  Recycling  Bulky Services": 0,
+        "Trees City Row": 0
+      }
     }
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 418
-    },
-    {
       "name": "Phone",
-      "count": 946
+      "count": 944
     },
     {
       "name": "Mobile app",
-      "count": 758
+      "count": 753
+    },
+    {
+      "name": "Other / not specified",
+      "count": 417
     }
   ],
   "stuck": [
@@ -452,33 +452,6 @@
   "method": "Resolved and canceled are separate. Closure medians use resolved records with a closure date and nonnegative duration, among requests opened in this window. They exclude still-open requests and do not estimate how long an open request will take. City comparison uses the same opening window and status rules. Unlocated records cannot be assigned to a neighborhood.",
   "history": [
     {
-      "month": "2023-11",
-      "count": 148,
-      "types": {
-        "Animal Services": 5,
-        "Health Code Violations": 5,
-        "Healthy Homes": 2,
-        "Other": 6,
-        "Illegal Dumping": 11,
-        "Land Bank Issues": 1,
-        "Property Violations": 33,
-        "Recycling Cart Program": 2,
-        "Right-of-Way / Inspections": 2,
-        "Sewer and Stormwater": 5,
-        "Sidewalks and Curbs": 2,
-        "Solid Waste Services": 7,
-        "Street Cleaning / Sweeping": 1,
-        "Streetlights": 2,
-        "Street Maintenance": 6,
-        "Traffic Signs and Street Markings": 7,
-        "Trash / Recycling / Bulky Services": 16,
-        "Trees City Row": 3,
-        "Vehicles and Parking": 12,
-        "Water Service": 10,
-        "Zoning and Permits": 10
-      }
-    },
-    {
       "month": "2023-12",
       "count": 124,
       "types": {
@@ -506,7 +479,7 @@
       "month": "2024-01",
       "count": 207,
       "types": {
-        "Other": 12,
+        "Other": 14,
         "A Pothole": 14,
         "Dangerous Buildings": 1,
         "Health Code Violations": 5,
@@ -518,7 +491,6 @@
         "Recycling Cart Program": 1,
         "Right-of-Way / Inspections": 2,
         "Sewer and Stormwater": 3,
-        "Sidewalks and Curbs": 2,
         "Solid Waste Services": 1,
         "Street Cleaning / Sweeping": 1,
         "Streetlights": 1,
@@ -561,7 +533,7 @@
       "month": "2024-03",
       "count": 187,
       "types": {
-        "Other": 18,
+        "Other": 20,
         "Animal Services": 4,
         "A Pothole": 10,
         "Illegal Dumping": 49,
@@ -570,7 +542,6 @@
         "Recycling Cart Program": 4,
         "Right-of-Way / Inspections": 1,
         "Sewer and Stormwater": 5,
-        "Sidewalks and Curbs": 2,
         "Solid Waste Services": 2,
         "Street Cleaning / Sweeping": 1,
         "Streetlights": 1,
@@ -587,7 +558,7 @@
       "month": "2024-04",
       "count": 155,
       "types": {
-        "Other": 15,
+        "Other": 16,
         "Animal Services": 9,
         "A Pothole": 7,
         "Dangerous Buildings": 3,
@@ -599,7 +570,6 @@
         "Property Violations": 29,
         "Recycling Cart Program": 4,
         "Sewer and Stormwater": 3,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 2,
         "Street Cleaning / Sweeping": 1,
         "Streetlights": 2,
@@ -616,7 +586,7 @@
       "month": "2024-05",
       "count": 147,
       "types": {
-        "Other": 3,
+        "Other": 5,
         "A Pothole": 9,
         "Health Code Violations": 1,
         "Healthy Homes": 3,
@@ -627,7 +597,6 @@
         "Recycling Cart Program": 5,
         "Right-of-Way / Inspections": 2,
         "Sewer and Stormwater": 2,
-        "Sidewalks and Curbs": 2,
         "Solid Waste Services": 13,
         "Street Cleaning / Sweeping": 2,
         "Streetlights": 5,
@@ -673,7 +642,7 @@
         "Animal Services": 8,
         "A Pothole": 12,
         "Dangerous Buildings": 5,
-        "Other": 13,
+        "Other": 14,
         "Health Code Violations": 2,
         "Healthy Homes": 1,
         "Illegal Dumping": 41,
@@ -683,7 +652,6 @@
         "Recycling Cart Program": 1,
         "Right-of-Way / Inspections": 5,
         "Sewer and Stormwater": 4,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 9,
         "Street Cleaning / Sweeping": 3,
         "Streetlights": 3,
@@ -730,7 +698,7 @@
       "count": 234,
       "types": {
         "A Pothole": 6,
-        "Other": 16,
+        "Other": 18,
         "Health Code Violations": 3,
         "Healthy Homes": 1,
         "Illegal Dumping": 45,
@@ -738,7 +706,6 @@
         "Property Violations": 46,
         "Recycling Cart Program": 6,
         "Sewer and Stormwater": 8,
-        "Sidewalks and Curbs": 2,
         "Solid Waste Services": 6,
         "Street Cleaning / Sweeping": 2,
         "Street Maintenance": 3,
@@ -755,7 +722,7 @@
       "month": "2024-10",
       "count": 228,
       "types": {
-        "Other": 21,
+        "Other": 24,
         "Animal Services": 10,
         "A Pothole": 8,
         "Health Code Violations": 5,
@@ -766,7 +733,6 @@
         "Recycling Cart Program": 1,
         "Right-of-Way / Inspections": 4,
         "Sewer and Stormwater": 5,
-        "Sidewalks and Curbs": 3,
         "Solid Waste Services": 5,
         "Street Cleaning / Sweeping": 2,
         "Streetlights": 2,
@@ -844,14 +810,13 @@
         "Animal Services": 2,
         "A Pothole": 8,
         "Dangerous Buildings": 2,
-        "Other": 26,
+        "Other": 27,
         "Health Code Violations": 1,
         "Healthy Homes": 1,
         "Illegal Dumping": 10,
         "Property Violations": 21,
         "Recycling Cart Program": 2,
         "Sewer and Stormwater": 3,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 10,
         "Streetlights": 1,
         "Street Maintenance": 1,
@@ -891,7 +856,7 @@
       "count": 208,
       "types": {
         "A Pothole": 29,
-        "Other": 20,
+        "Other": 22,
         "Health Code Violations": 1,
         "Healthy Homes": 1,
         "Illegal Dumping": 32,
@@ -900,7 +865,6 @@
         "Property Violations": 29,
         "Recycling Cart Program": 2,
         "Sewer and Stormwater": 6,
-        "Sidewalks and Curbs": 2,
         "Solid Waste Services": 8,
         "Street Cleaning / Sweeping": 2,
         "Streetlights": 3,
@@ -918,7 +882,7 @@
       "month": "2025-04",
       "count": 171,
       "types": {
-        "Other": 19,
+        "Other": 20,
         "Animal Services": 4,
         "A Pothole": 13,
         "Dangerous Buildings": 2,
@@ -930,7 +894,6 @@
         "Property Violations": 38,
         "Recycling Cart Program": 2,
         "Sewer and Stormwater": 6,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 7,
         "Street Cleaning / Sweeping": 1,
         "Street Maintenance": 2,
@@ -949,7 +912,7 @@
       "types": {
         "Animal Services": 5,
         "A Pothole": 7,
-        "Other": 14,
+        "Other": 15,
         "Dangerous Buildings": 1,
         "Health Code Violations": 1,
         "Healthy Homes": 2,
@@ -958,7 +921,6 @@
         "Property Violations": 34,
         "Recycling Cart Program": 4,
         "Sewer and Stormwater": 8,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 6,
         "Streetlights": 2,
         "Traffic Signs and Street Markings": 2,
@@ -1031,7 +993,7 @@
       "month": "2025-08",
       "count": 218,
       "types": {
-        "Other": 17,
+        "Other": 18,
         "Animal Services": 32,
         "A Pothole": 3,
         "Dangerous Buildings": 1,
@@ -1044,7 +1006,6 @@
         "Recycling Cart Program": 3,
         "Right-of-Way / Inspections": 4,
         "Sewer and Stormwater": 8,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 2,
         "Street Cleaning / Sweeping": 1,
         "Streetlights": 2,
@@ -1093,7 +1054,7 @@
       "types": {
         "Animal Services": 27,
         "A Pothole": 4,
-        "Other": 20,
+        "Other": 24,
         "Health Code Violations": 1,
         "Healthy Homes": 1,
         "Illegal Dumping": 38,
@@ -1101,7 +1062,6 @@
         "Recycling Cart Program": 5,
         "Right-of-Way / Inspections": 1,
         "Sewer and Stormwater": 2,
-        "Sidewalks and Curbs": 4,
         "Solid Waste Services": 1,
         "Streetlights": 2,
         "Street Maintenance": 2,
@@ -1121,14 +1081,13 @@
       "types": {
         "Animal Services": 38,
         "Dangerous Buildings": 1,
-        "Other": 20,
+        "Other": 21,
         "Healthy Homes": 2,
         "Illegal Dumping": 23,
         "Property Violations": 22,
         "Recycling Cart Program": 7,
         "Right-of-Way / Inspections": 1,
         "Sewer and Stormwater": 5,
-        "Sidewalks and Curbs": 1,
         "Streetlights": 1,
         "Traffic Signs and Street Markings": 1,
         "Trash Cart Program": 11,
@@ -1222,7 +1181,7 @@
       "month": "2026-03",
       "count": 167,
       "types": {
-        "Other": 13,
+        "Other": 16,
         "Animal Services": 24,
         "A Pothole": 10,
         "Health Code Violations": 2,
@@ -1233,7 +1192,6 @@
         "Property Violations": 37,
         "Recycling Cart Program": 7,
         "Sewer and Stormwater": 6,
-        "Sidewalks and Curbs": 3,
         "Solid Waste Services": 3,
         "Street Cleaning / Sweeping": 1,
         "Streetlights": 2,
@@ -1251,7 +1209,7 @@
       "month": "2026-04",
       "count": 202,
       "types": {
-        "Other": 8,
+        "Other": 9,
         "Animal Services": 29,
         "A Pothole": 5,
         "Dangerous Buildings": 3,
@@ -1262,7 +1220,6 @@
         "Property Violations": 41,
         "Recycling Cart Program": 8,
         "Sewer and Stormwater": 8,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 5,
         "Street Maintenance": 5,
         "Tents or Sleeping Structures": 1,
@@ -1278,7 +1235,7 @@
       "month": "2026-05",
       "count": 214,
       "types": {
-        "Other": 11,
+        "Other": 12,
         "Animal Services": 23,
         "A Pothole": 7,
         "Dangerous Buildings": 3,
@@ -1291,7 +1248,6 @@
         "Recycling Cart Program": 1,
         "Right-of-Way / Inspections": 2,
         "Sewer and Stormwater": 4,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 4,
         "Street Cleaning / Sweeping": 2,
         "Streetlights": 3,
@@ -1312,7 +1268,7 @@
       "types": {
         "Animal Services": 31,
         "A Pothole": 4,
-        "Other": 5,
+        "Other": 7,
         "Dangerous Buildings": 2,
         "Health Code Violations": 2,
         "Healthy Homes": 1,
@@ -1323,7 +1279,6 @@
         "Recycling Cart Program": 3,
         "Right-of-Way / Inspections": 1,
         "Sewer and Stormwater": 2,
-        "Sidewalks and Curbs": 2,
         "Solid Waste Services": 4,
         "Streetlights": 5,
         "Street Maintenance": 1,
@@ -1371,7 +1326,7 @@
       "month": "2026-08",
       "count": 191,
       "types": {
-        "Other": 3,
+        "Other": 6,
         "Animal Services": 23,
         "A Pothole": 7,
         "Health Code Violations": 1,
@@ -1382,7 +1337,6 @@
         "Recycling Cart Program": 4,
         "Right-of-Way / Inspections": 2,
         "Sewer and Stormwater": 2,
-        "Sidewalks and Curbs": 3,
         "Solid Waste Services": 5,
         "Street Cleaning / Sweeping": 1,
         "Streetlights": 1,
@@ -1402,7 +1356,7 @@
       "types": {
         "Animal Services": 31,
         "A Pothole": 4,
-        "Other": 1,
+        "Other": 2,
         "Health Code Violations": 2,
         "Illegal Dumping": 17,
         "Land Bank Issues": 2,
@@ -1410,7 +1364,6 @@
         "Property Violations": 48,
         "Recycling Cart Program": 4,
         "Sewer and Stormwater": 4,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 2,
         "Street Cleaning / Sweeping": 2,
         "Streetlights": 2,
@@ -1428,7 +1381,7 @@
       "month": "2026-10",
       "count": 150,
       "types": {
-        "Other": 1,
+        "Other": 3,
         "Animal Services": 22,
         "A Pothole": 3,
         "Health Code Violations": 4,
@@ -1438,7 +1391,6 @@
         "Property Violations": 21,
         "Recycling Cart Program": 3,
         "Sewer and Stormwater": 3,
-        "Sidewalks and Curbs": 2,
         "Solid Waste Services": 5,
         "Street Cleaning / Sweeping": 3,
         "Streetlights": 1,
@@ -1456,7 +1408,7 @@
       "month": "2026-11",
       "count": 129,
       "types": {
-        "Other": 3,
+        "Other": 4,
         "Animal Services": 27,
         "A Pothole": 4,
         "Health Code Violations": 1,
@@ -1464,7 +1416,6 @@
         "Illegal Dumping": 23,
         "Property Violations": 16,
         "Recycling Cart Program": 6,
-        "Sidewalks and Curbs": 1,
         "Solid Waste Services": 2,
         "Street Cleaning / Sweeping": 1,
         "Streetlights": 2,

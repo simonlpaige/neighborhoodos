@@ -1,31 +1,31 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-02",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-01T00:09:30.264Z",
+  "generatedAt": "2026-12-02T09:08:31.599Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1113,
-  "requests30": 65,
-  "requests90": 236,
+  "total": 1110,
+  "requests30": 61,
+  "requests90": 233,
   "counts": {
     "open": 169,
-    "resolved": 899,
+    "resolved": 896,
     "canceled": 45
   },
-  "openOver60": 122,
+  "openOver60": 124,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 218,
+      "count": 217,
       "medianDays": 2,
-      "closedSample": 217,
+      "closedSample": 216,
       "cityMedianDays": 1
     },
     {
       "type": "Animal Services",
-      "count": 198,
+      "count": 196,
       "medianDays": 1,
-      "closedSample": 152,
+      "closedSample": 150,
       "cityMedianDays": 0
     },
     {
@@ -96,7 +96,7 @@
       "count": 18,
       "medianDays": 7,
       "closedSample": 15,
-      "cityMedianDays": 9
+      "cityMedianDays": 8
     },
     {
       "type": "Zoning and Permits",
@@ -159,7 +159,7 @@
       "count": 10,
       "medianDays": 15,
       "closedSample": 7,
-      "cityMedianDays": 10
+      "cityMedianDays": 11
     },
     {
       "type": "Street Cleaning / Sweeping",
@@ -173,7 +173,7 @@
       "count": 8,
       "medianDays": 6,
       "closedSample": 3,
-      "cityMedianDays": 3
+      "cityMedianDays": 2
     },
     {
       "type": "Homeless Camp",
@@ -215,7 +215,7 @@
       "count": 3,
       "medianDays": 99.5,
       "closedSample": 2,
-      "cityMedianDays": 31.5
+      "cityMedianDays": 30.5
     },
     {
       "type": "Land Bank Issues",
@@ -268,17 +268,6 @@
     }
   ],
   "trend": [
-    {
-      "month": "2025-12",
-      "count": 71,
-      "types": {
-        "Trash  Recycling  Bulky Services": 19,
-        "Animal Services": 16,
-        "Property Violations": 7,
-        "A Pothole": 2,
-        "Healthy Homes": 6
-      }
-    },
     {
       "month": "2026-01",
       "count": 82,
@@ -399,12 +388,23 @@
         "A Pothole": 5,
         "Healthy Homes": 2
       }
+    },
+    {
+      "month": "2026-12",
+      "count": 0,
+      "types": {
+        "Trash  Recycling  Bulky Services": 0,
+        "Animal Services": 0,
+        "Property Violations": 0,
+        "A Pothole": 0,
+        "Healthy Homes": 0
+      }
     }
   ],
   "channels": [
     {
       "name": "Phone",
-      "count": 637
+      "count": 634
     },
     {
       "name": "Other / not specified",
@@ -444,25 +444,6 @@
   "privacy": "No household complaint locations, resident names, free text, coordinates, or individual animal / encampment records are published. Stuck list contains allowlisted public infrastructure only, rounded to a block.",
   "method": "Resolved and canceled are separate. Closure medians use resolved records with a closure date and nonnegative duration, among requests opened in this window. They exclude still-open requests and do not estimate how long an open request will take. City comparison uses the same opening window and status rules. Unlocated records cannot be assigned to a neighborhood.",
   "history": [
-    {
-      "month": "2023-11",
-      "count": 69,
-      "types": {
-        "Other": 5,
-        "Animal Services": 3,
-        "Healthy Homes": 3,
-        "Illegal Dumping": 2,
-        "Property Violations": 7,
-        "Recycling Cart Program": 1,
-        "Sewer and Stormwater": 3,
-        "Solid Waste Services": 3,
-        "Street Maintenance": 4,
-        "Trash / Recycling / Bulky Services": 29,
-        "Trees City Row": 2,
-        "Vehicles and Parking": 4,
-        "Water Service": 3
-      }
-    },
     {
       "month": "2023-12",
       "count": 75,
