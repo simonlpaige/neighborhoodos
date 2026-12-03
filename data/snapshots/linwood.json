@@ -1,18 +1,18 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-02T09:08:26.931Z",
+  "generatedAt": "2026-12-03T13:35:15.423Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3659,
-  "requests30": 186,
-  "requests90": 692,
+  "total": 3656,
+  "requests30": 175,
+  "requests90": 681,
   "counts": {
     "open": 600,
-    "resolved": 2841,
+    "resolved": 2838,
     "canceled": 218
   },
-  "openOver60": 455,
+  "openOver60": 457,
   "types": [
     {
       "type": "Property Violations",
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 534,
+      "count": 533,
       "medianDays": 0,
-      "closedSample": 412,
+      "closedSample": 411,
       "cityMedianDays": 0
     },
     {
@@ -37,9 +37,9 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 386,
+      "count": 385,
       "medianDays": 7,
-      "closedSample": 360,
+      "closedSample": 359,
       "cityMedianDays": 6
     },
     {
@@ -54,7 +54,7 @@
       "count": 122,
       "medianDays": 8,
       "closedSample": 97,
-      "cityMedianDays": 8
+      "cityMedianDays": 9
     },
     {
       "type": "Trees City Row",
@@ -86,9 +86,9 @@
     },
     {
       "type": "Healthy Homes",
-      "count": 91,
-      "medianDays": 10,
-      "closedSample": 87,
+      "count": 90,
+      "medianDays": 10.5,
+      "closedSample": 86,
       "cityMedianDays": 9
     },
     {
@@ -446,7 +446,7 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 1974
+      "count": 1971
     },
     {
       "name": "Other / not specified",

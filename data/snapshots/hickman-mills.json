@@ -1,16 +1,16 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-02T09:08:31.599Z",
+  "generatedAt": "2026-12-03T13:35:17.254Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1110,
-  "requests30": 61,
-  "requests90": 233,
+  "total": 1107,
+  "requests30": 59,
+  "requests90": 228,
   "counts": {
     "open": 169,
-    "resolved": 896,
-    "canceled": 45
+    "resolved": 894,
+    "canceled": 44
   },
   "openOver60": 124,
   "types": [
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 196,
+      "count": 194,
       "medianDays": 1,
-      "closedSample": 150,
+      "closedSample": 149,
       "cityMedianDays": 0
     },
     {
@@ -44,9 +44,9 @@
     },
     {
       "type": "Healthy Homes",
-      "count": 57,
+      "count": 56,
       "medianDays": 10,
-      "closedSample": 57,
+      "closedSample": 56,
       "cityMedianDays": 9
     },
     {
@@ -96,7 +96,7 @@
       "count": 18,
       "medianDays": 7,
       "closedSample": 15,
-      "cityMedianDays": 8
+      "cityMedianDays": 9
     },
     {
       "type": "Zoning and Permits",
@@ -403,12 +403,12 @@
   ],
   "channels": [
     {
-      "name": "Phone",
-      "count": 634
-    },
-    {
       "name": "Other / not specified",
       "count": 204
+    },
+    {
+      "name": "Phone",
+      "count": 631
     },
     {
       "name": "Mobile app",
