@@ -1,18 +1,18 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-03T13:35:17.254Z",
+  "generatedAt": "2026-12-04T19:47:58.512Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1107,
-  "requests30": 59,
+  "total": 1106,
+  "requests30": 50,
   "requests90": 228,
   "counts": {
     "open": 169,
-    "resolved": 894,
+    "resolved": 893,
     "canceled": 44
   },
-  "openOver60": 124,
+  "openOver60": 125,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
@@ -30,9 +30,9 @@
     },
     {
       "type": "Property Violations",
-      "count": 143,
+      "count": 142,
       "medianDays": 6,
-      "closedSample": 49,
+      "closedSample": 48,
       "cityMedianDays": 12
     },
     {
@@ -103,7 +103,7 @@
       "count": 16,
       "medianDays": 17,
       "closedSample": 10,
-      "cityMedianDays": 21.5
+      "cityMedianDays": 21
     },
     {
       "type": "Vehicles and Parking",
@@ -166,7 +166,7 @@
       "count": 9,
       "medianDays": 7,
       "closedSample": 8,
-      "cityMedianDays": 22
+      "cityMedianDays": 21.5
     },
     {
       "type": "Administration or Questions",
@@ -180,7 +180,7 @@
       "count": 7,
       "medianDays": 1,
       "closedSample": 3,
-      "cityMedianDays": 10
+      "cityMedianDays": 9.5
     },
     {
       "type": "Right-of-Way / Inspections",
@@ -403,16 +403,16 @@
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 204
-    },
-    {
       "name": "Phone",
       "count": 631
     },
     {
       "name": "Mobile app",
       "count": 272
+    },
+    {
+      "name": "Other / not specified",
+      "count": 203
     }
   ],
   "stuck": [

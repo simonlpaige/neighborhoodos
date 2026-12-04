@@ -1,18 +1,18 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-03T13:35:16.357Z",
+  "generatedAt": "2026-12-04T19:47:57.886Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2111,
-  "requests30": 113,
-  "requests90": 427,
+  "total": 2106,
+  "requests30": 110,
+  "requests90": 426,
   "counts": {
     "open": 390,
-    "resolved": 1577,
+    "resolved": 1572,
     "canceled": 144
   },
-  "openOver60": 295,
+  "openOver60": 297,
   "types": [
     {
       "type": "Property Violations",
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 316,
+      "count": 315,
       "medianDays": 0,
-      "closedSample": 253,
+      "closedSample": 252,
       "cityMedianDays": 0
     },
     {
@@ -65,9 +65,9 @@
     },
     {
       "type": "Vehicles and Parking",
-      "count": 70,
+      "count": 69,
       "medianDays": 6,
-      "closedSample": 66,
+      "closedSample": 65,
       "cityMedianDays": 6
     },
     {
@@ -79,9 +79,9 @@
     },
     {
       "type": "Recycling Cart Program",
-      "count": 49,
-      "medianDays": 14.5,
-      "closedSample": 36,
+      "count": 48,
+      "medianDays": 14,
+      "closedSample": 35,
       "cityMedianDays": 11
     },
     {
@@ -99,18 +99,18 @@
       "cityMedianDays": 6
     },
     {
-      "type": "Homeless Camp",
-      "count": 38,
-      "medianDays": 56,
-      "closedSample": 12,
-      "cityMedianDays": 10
-    },
-    {
       "type": "Sewer and Stormwater",
       "count": 38,
       "medianDays": 6.5,
       "closedSample": 34,
       "cityMedianDays": 3
+    },
+    {
+      "type": "Homeless Camp",
+      "count": 37,
+      "medianDays": 31,
+      "closedSample": 11,
+      "cityMedianDays": 9.5
     },
     {
       "type": "Traffic Signs and Street Markings",
@@ -145,7 +145,7 @@
       "count": 20,
       "medianDays": 30,
       "closedSample": 11,
-      "cityMedianDays": 21.5
+      "cityMedianDays": 21
     },
     {
       "type": "Streetlights",
@@ -187,13 +187,13 @@
       "count": 12,
       "medianDays": 26.5,
       "closedSample": 10,
-      "cityMedianDays": 22
+      "cityMedianDays": 21.5
     },
     {
       "type": "Traffic Signals",
-      "count": 11,
+      "count": 10,
       "medianDays": 1,
-      "closedSample": 11,
+      "closedSample": 10,
       "cityMedianDays": 1
     },
     {
@@ -410,12 +410,12 @@
   ],
   "channels": [
     {
-      "name": "Phone",
-      "count": 941
+      "name": "Mobile app",
+      "count": 751
     },
     {
-      "name": "Mobile app",
-      "count": 753
+      "name": "Phone",
+      "count": 938
     },
     {
       "name": "Other / not specified",
