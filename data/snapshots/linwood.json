@@ -1,38 +1,38 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-04T19:47:56.941Z",
+  "generatedAt": "2026-12-05T19:23:57.030Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3642,
-  "requests30": 165,
-  "requests90": 680,
+  "total": 3631,
+  "requests30": 157,
+  "requests90": 676,
   "counts": {
     "open": 600,
-    "resolved": 2826,
+    "resolved": 2815,
     "canceled": 216
   },
-  "openOver60": 460,
+  "openOver60": 461,
   "types": [
     {
       "type": "Property Violations",
-      "count": 845,
+      "count": 844,
       "medianDays": 10,
-      "closedSample": 403,
+      "closedSample": 402,
       "cityMedianDays": 12
     },
     {
       "type": "Animal Services",
-      "count": 529,
+      "count": 527,
       "medianDays": 0,
-      "closedSample": 408,
+      "closedSample": 406,
       "cityMedianDays": 0
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 399,
+      "count": 393,
       "medianDays": 1,
-      "closedSample": 396,
+      "closedSample": 390,
       "cityMedianDays": 1
     },
     {
@@ -85,18 +85,18 @@
       "cityMedianDays": 4
     },
     {
-      "type": "Healthy Homes",
-      "count": 90,
-      "medianDays": 10.5,
-      "closedSample": 86,
-      "cityMedianDays": 9
-    },
-    {
       "type": "Recycling Cart Program",
       "count": 90,
       "medianDays": 10,
       "closedSample": 76,
       "cityMedianDays": 11
+    },
+    {
+      "type": "Healthy Homes",
+      "count": 89,
+      "medianDays": 11,
+      "closedSample": 85,
+      "cityMedianDays": 9
     },
     {
       "type": "A Pothole",
@@ -117,7 +117,7 @@
       "count": 46,
       "medianDays": 18.5,
       "closedSample": 32,
-      "cityMedianDays": 12
+      "cityMedianDays": 11.5
     },
     {
       "type": "Street Maintenance",
@@ -166,7 +166,7 @@
       "count": 27,
       "medianDays": 11,
       "closedSample": 14,
-      "cityMedianDays": 9.5
+      "cityMedianDays": 9
     },
     {
       "type": "Health Code Violations",
@@ -184,9 +184,9 @@
     },
     {
       "type": "Dangerous Buildings",
-      "count": 22,
+      "count": 21,
       "medianDays": 0,
-      "closedSample": 5,
+      "closedSample": 4,
       "cityMedianDays": 30.5
     },
     {
@@ -208,7 +208,7 @@
       "count": 19,
       "medianDays": 46,
       "closedSample": 15,
-      "cityMedianDays": 21.5
+      "cityMedianDays": 22
     },
     {
       "type": "Traffic Calming or Concerns",
@@ -445,16 +445,16 @@
   ],
   "channels": [
     {
+      "name": "Mobile app",
+      "count": 867
+    },
+    {
       "name": "Phone",
-      "count": 1962
+      "count": 1953
     },
     {
       "name": "Other / not specified",
-      "count": 813
-    },
-    {
-      "name": "Mobile app",
-      "count": 867
+      "count": 811
     }
   ],
   "stuck": [
