@@ -1,24 +1,24 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-05T19:23:58.180Z",
+  "generatedAt": "2026-12-06T19:23:25.591Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2099,
-  "requests30": 100,
-  "requests90": 426,
+  "total": 2094,
+  "requests30": 93,
+  "requests90": 424,
   "counts": {
     "open": 390,
-    "resolved": 1566,
+    "resolved": 1561,
     "canceled": 143
   },
-  "openOver60": 299,
+  "openOver60": 300,
   "types": [
     {
       "type": "Property Violations",
-      "count": 418,
-      "medianDays": 52,
-      "closedSample": 177,
+      "count": 415,
+      "medianDays": 50.5,
+      "closedSample": 174,
       "cityMedianDays": 12
     },
     {
@@ -54,7 +54,7 @@
       "count": 74,
       "medianDays": 10,
       "closedSample": 57,
-      "cityMedianDays": 9
+      "cityMedianDays": 8
     },
     {
       "type": "Water Service",
@@ -79,9 +79,9 @@
     },
     {
       "type": "Recycling Cart Program",
-      "count": 47,
+      "count": 46,
       "medianDays": 14,
-      "closedSample": 34,
+      "closedSample": 33,
       "cityMedianDays": 11
     },
     {
@@ -212,9 +212,9 @@
     },
     {
       "type": "Food Safety",
-      "count": 8,
-      "medianDays": 4,
-      "closedSample": 7,
+      "count": 7,
+      "medianDays": 3.5,
+      "closedSample": 6,
       "cityMedianDays": 2
     },
     {
@@ -410,16 +410,16 @@
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 417
-    },
-    {
       "name": "Mobile app",
-      "count": 748
+      "count": 745
     },
     {
       "name": "Phone",
       "count": 934
+    },
+    {
+      "name": "Other / not specified",
+      "count": 415
     }
   ],
   "stuck": [

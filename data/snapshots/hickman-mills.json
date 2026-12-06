@@ -1,18 +1,18 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-05T19:23:58.901Z",
+  "generatedAt": "2026-12-06T19:23:26.562Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1104,
-  "requests30": 48,
-  "requests90": 225,
+  "total": 1102,
+  "requests30": 44,
+  "requests90": 223,
   "counts": {
     "open": 168,
-    "resolved": 892,
+    "resolved": 890,
     "canceled": 44
   },
-  "openOver60": 124,
+  "openOver60": 126,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
@@ -96,7 +96,7 @@
       "count": 18,
       "medianDays": 7,
       "closedSample": 15,
-      "cityMedianDays": 9
+      "cityMedianDays": 8
     },
     {
       "type": "Zoning and Permits",
@@ -141,13 +141,6 @@
       "cityMedianDays": 1
     },
     {
-      "type": "Traffic Signs and Street Markings",
-      "count": 10,
-      "medianDays": 4.5,
-      "closedSample": 10,
-      "cityMedianDays": 3
-    },
-    {
       "type": "Traffic Calming or Concerns",
       "count": 10,
       "medianDays": 3,
@@ -160,6 +153,13 @@
       "medianDays": 15,
       "closedSample": 7,
       "cityMedianDays": 11
+    },
+    {
+      "type": "Traffic Signs and Street Markings",
+      "count": 9,
+      "medianDays": 5,
+      "closedSample": 9,
+      "cityMedianDays": 3
     },
     {
       "type": "Street Cleaning / Sweeping",
@@ -188,13 +188,6 @@
       "medianDays": 6,
       "closedSample": 7,
       "cityMedianDays": 7
-    },
-    {
-      "type": "Parks and Recreation",
-      "count": 4,
-      "medianDays": 23.5,
-      "closedSample": 4,
-      "cityMedianDays": 4
     },
     {
       "type": "Brush Special Collection Appointment Request",
@@ -230,6 +223,13 @@
       "medianDays": 3,
       "closedSample": 3,
       "cityMedianDays": 5
+    },
+    {
+      "type": "Parks and Recreation",
+      "count": 3,
+      "medianDays": 34,
+      "closedSample": 3,
+      "cityMedianDays": 4
     },
     {
       "type": "Snow",
@@ -404,15 +404,15 @@
   "channels": [
     {
       "name": "Mobile app",
-      "count": 272
-    },
-    {
-      "name": "Phone",
-      "count": 629
+      "count": 271
     },
     {
       "name": "Other / not specified",
       "count": 203
+    },
+    {
+      "name": "Phone",
+      "count": 628
     }
   ],
   "stuck": [
