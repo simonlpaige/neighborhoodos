@@ -1,18 +1,18 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-08T00:36:16.853Z",
+  "generatedAt": "2026-12-08T22:28:32.021Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3689,
-  "requests30": 214,
-  "requests90": 719,
+  "total": 3688,
+  "requests30": 212,
+  "requests90": 703,
   "counts": {
     "open": 609,
-    "resolved": 2861,
+    "resolved": 2860,
     "canceled": 219
   },
-  "openOver60": 463,
+  "openOver60": 465,
   "types": [
     {
       "type": "Property Violations",
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 527,
+      "count": 526,
       "medianDays": 0,
-      "closedSample": 407,
+      "closedSample": 406,
       "cityMedianDays": 0
     },
     {
@@ -131,7 +131,7 @@
       "count": 37,
       "medianDays": 5,
       "closedSample": 33,
-      "cityMedianDays": 4.5
+      "cityMedianDays": 4
     },
     {
       "type": "Zoning and Permits",
@@ -445,12 +445,12 @@
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 826
-    },
-    {
       "name": "Phone",
       "count": 1987
+    },
+    {
+      "name": "Other / not specified",
+      "count": 825
     },
     {
       "name": "Mobile app",

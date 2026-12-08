@@ -1,18 +1,18 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-08T00:36:19.993Z",
+  "generatedAt": "2026-12-08T22:28:33.724Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2146,
-  "requests30": 144,
-  "requests90": 463,
+  "total": 2145,
+  "requests30": 143,
+  "requests90": 455,
   "counts": {
     "open": 396,
-    "resolved": 1604,
+    "resolved": 1603,
     "canceled": 146
   },
-  "openOver60": 296,
+  "openOver60": 299,
   "types": [
     {
       "type": "Property Violations",
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 322,
+      "count": 321,
       "medianDays": 0,
-      "closedSample": 257,
+      "closedSample": 256,
       "cityMedianDays": 0
     },
     {
@@ -180,7 +180,7 @@
       "count": 14,
       "medianDays": 4,
       "closedSample": 13,
-      "cityMedianDays": 4.5
+      "cityMedianDays": 4
     },
     {
       "type": "Street Cleaning / Sweeping",
@@ -411,7 +411,7 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 955
+      "count": 954
     },
     {
       "name": "Other / not specified",

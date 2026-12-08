@@ -1,18 +1,18 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-08T00:36:21.524Z",
+  "generatedAt": "2026-12-08T22:28:35.129Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
   "total": 1120,
-  "requests30": 62,
-  "requests90": 233,
+  "requests30": 61,
+  "requests90": 230,
   "counts": {
     "open": 165,
     "resolved": 910,
     "canceled": 45
   },
-  "openOver60": 125,
+  "openOver60": 126,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
@@ -222,7 +222,7 @@
       "count": 3,
       "medianDays": 3,
       "closedSample": 3,
-      "cityMedianDays": 4.5
+      "cityMedianDays": 4
     },
     {
       "type": "Parks and Recreation",

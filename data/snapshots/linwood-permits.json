@@ -1,26 +1,47 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "source": "w8jz-wjgn",
-  "sourceMax": "2026-11-30",
-  "sourceUpdated": "2026-12-01",
+  "sourceMax": "2026-12-07",
+  "sourceUpdated": "2026-12-08",
   "parcelSource": "6g4y-sh3m",
   "parcelUpdated": "2023-12-30",
   "window": "Unique building permits issued in the trailing 365 days; not applications or all trade permits.",
-  "total": 82,
-  "issued30": 9,
-  "issued90": 39,
+  "total": 85,
+  "issued30": 12,
+  "issued90": 42,
   "byType": [
     {
       "type": "Residential",
-      "count": 45
+      "count": 47
     },
     {
       "type": "Commercial",
-      "count": 37
+      "count": 38
     }
   ],
   "recent": [
+    {
+      "number": "CPBR-2026-02999",
+      "issued": "2026-12-07",
+      "type": "Residential building",
+      "block": "4100 block of Garfield Ave",
+      "status": "issued"
+    },
+    {
+      "number": "CPBR-2026-02998",
+      "issued": "2026-12-07",
+      "type": "Residential building",
+      "block": "4100 block of Garfield Ave",
+      "status": "issued"
+    },
+    {
+      "number": "CPBC-2026-01168",
+      "issued": "2026-12-02",
+      "type": "Commercial building",
+      "block": "3800 block of Paseo",
+      "status": "issued"
+    },
     {
       "number": "CPBR-2026-02808",
       "issued": "2026-11-13",
@@ -103,27 +124,6 @@
       "issued": "2026-10-16",
       "type": "Residential building",
       "block": "3300 block of Park Ave",
-      "status": "issued"
-    },
-    {
-      "number": "CPBC-2026-00957",
-      "issued": "2026-10-05",
-      "type": "Commercial building",
-      "block": "2000 block of Euclid Ave",
-      "status": "issued"
-    },
-    {
-      "number": "CPBC-2026-00956",
-      "issued": "2026-10-05",
-      "type": "Commercial building",
-      "block": "2000 block of Euclid Ave",
-      "status": "issued"
-    },
-    {
-      "number": "CPBC-2026-00955",
-      "issued": "2026-10-05",
-      "type": "Commercial building",
-      "block": "2000 block of Euclid Ave",
       "status": "issued"
     }
   ],
