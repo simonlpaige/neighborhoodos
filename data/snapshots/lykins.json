@@ -1,45 +1,45 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-06",
-  "sourceMax": "2026-11-30",
-  "generatedAt": "2026-12-06T19:23:25.591Z",
+  "asOf": "2026-12-07",
+  "sourceMax": "2026-12-07",
+  "generatedAt": "2026-12-08T00:36:19.993Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2094,
-  "requests30": 93,
-  "requests90": 424,
+  "total": 2146,
+  "requests30": 144,
+  "requests90": 463,
   "counts": {
-    "open": 390,
-    "resolved": 1561,
-    "canceled": 143
+    "open": 396,
+    "resolved": 1604,
+    "canceled": 146
   },
-  "openOver60": 300,
+  "openOver60": 296,
   "types": [
     {
       "type": "Property Violations",
-      "count": 415,
+      "count": 425,
       "medianDays": 50.5,
       "closedSample": 174,
       "cityMedianDays": 12
     },
     {
       "type": "Animal Services",
-      "count": 313,
+      "count": 322,
       "medianDays": 0,
-      "closedSample": 250,
+      "closedSample": 257,
       "cityMedianDays": 0
     },
     {
       "type": "Illegal Dumping",
-      "count": 308,
-      "medianDays": 4.5,
-      "closedSample": 266,
+      "count": 321,
+      "medianDays": 4,
+      "closedSample": 275,
       "cityMedianDays": 6
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 204,
+      "count": 210,
       "medianDays": 1,
-      "closedSample": 201,
+      "closedSample": 207,
       "cityMedianDays": 1
     },
     {
@@ -51,37 +51,37 @@
     },
     {
       "type": "Trash Cart Program",
-      "count": 74,
+      "count": 78,
       "medianDays": 10,
-      "closedSample": 57,
-      "cityMedianDays": 8
+      "closedSample": 60,
+      "cityMedianDays": 9
     },
     {
       "type": "Water Service",
-      "count": 72,
+      "count": 77,
       "medianDays": 1,
-      "closedSample": 62,
+      "closedSample": 66,
       "cityMedianDays": 2
     },
     {
       "type": "Vehicles and Parking",
       "count": 69,
       "medianDays": 6,
-      "closedSample": 65,
+      "closedSample": 66,
       "cityMedianDays": 6
     },
     {
       "type": "A Pothole",
       "count": 63,
-      "medianDays": 3.5,
-      "closedSample": 54,
+      "medianDays": 3,
+      "closedSample": 53,
       "cityMedianDays": 5
     },
     {
       "type": "Recycling Cart Program",
-      "count": 46,
+      "count": 47,
       "medianDays": 14,
-      "closedSample": 33,
+      "closedSample": 36,
       "cityMedianDays": 11
     },
     {
@@ -93,17 +93,17 @@
     },
     {
       "type": "Tents or Sleeping Structures",
-      "count": 42,
+      "count": 44,
       "medianDays": 3.5,
       "closedSample": 18,
       "cityMedianDays": 6
     },
     {
       "type": "Sewer and Stormwater",
-      "count": 38,
-      "medianDays": 6.5,
-      "closedSample": 34,
-      "cityMedianDays": 3
+      "count": 37,
+      "medianDays": 7.5,
+      "closedSample": 36,
+      "cityMedianDays": 4
     },
     {
       "type": "Homeless Camp",
@@ -116,14 +116,14 @@
       "type": "Traffic Signs and Street Markings",
       "count": 28,
       "medianDays": 2,
-      "closedSample": 22,
+      "closedSample": 24,
       "cityMedianDays": 3
     },
     {
       "type": "Health Code Violations",
-      "count": 27,
+      "count": 28,
       "medianDays": 3,
-      "closedSample": 24,
+      "closedSample": 25,
       "cityMedianDays": 2
     },
     {
@@ -135,14 +135,14 @@
     },
     {
       "type": "Land Bank Issues",
-      "count": 21,
-      "medianDays": 30,
-      "closedSample": 14,
-      "cityMedianDays": 11.5
+      "count": 22,
+      "medianDays": 33.5,
+      "closedSample": 18,
+      "cityMedianDays": 12
     },
     {
       "type": "Zoning and Permits",
-      "count": 20,
+      "count": 21,
       "medianDays": 30,
       "closedSample": 11,
       "cityMedianDays": 21
@@ -180,14 +180,14 @@
       "count": 14,
       "medianDays": 4,
       "closedSample": 13,
-      "cityMedianDays": 5
+      "cityMedianDays": 4.5
     },
     {
       "type": "Street Cleaning / Sweeping",
       "count": 12,
-      "medianDays": 26.5,
-      "closedSample": 10,
-      "cityMedianDays": 22
+      "medianDays": 24,
+      "closedSample": 11,
+      "cityMedianDays": 21
     },
     {
       "type": "Traffic Signals",
@@ -197,6 +197,13 @@
       "cityMedianDays": 1
     },
     {
+      "type": "Right-of-Way / Inspections",
+      "count": 10,
+      "medianDays": 4,
+      "closedSample": 9,
+      "cityMedianDays": 7
+    },
+    {
       "type": "Tents/Sleeping Structures",
       "count": 10,
       "medianDays": 3,
@@ -204,17 +211,10 @@
       "cityMedianDays": 10
     },
     {
-      "type": "Right-of-Way / Inspections",
-      "count": 9,
-      "medianDays": 4,
-      "closedSample": 9,
-      "cityMedianDays": 7
-    },
-    {
       "type": "Food Safety",
       "count": 7,
-      "medianDays": 3.5,
-      "closedSample": 6,
+      "medianDays": 4,
+      "closedSample": 7,
       "cityMedianDays": 2
     },
     {
@@ -222,7 +222,7 @@
       "count": 6,
       "medianDays": 1,
       "closedSample": 6,
-      "cityMedianDays": 1
+      "cityMedianDays": 1.5
     },
     {
       "type": "Administration or Questions",
@@ -239,18 +239,18 @@
       "cityMedianDays": 3
     },
     {
-      "type": "311 Research and Investigation",
-      "count": 3,
-      "medianDays": 0.5,
-      "closedSample": 2,
-      "cityMedianDays": 1
-    },
-    {
       "type": "Bridge",
       "count": 2,
       "medianDays": 8.5,
       "closedSample": 2,
       "cityMedianDays": 11
+    },
+    {
+      "type": "311 Research and Investigation",
+      "count": 2,
+      "medianDays": 0.5,
+      "closedSample": 2,
+      "cityMedianDays": 1
     },
     {
       "type": "Graffiti",
@@ -354,7 +354,7 @@
     },
     {
       "month": "2026-08",
-      "count": 191,
+      "count": 192,
       "types": {
         "Property Violations": 40,
         "Animal Services": 23,
@@ -387,39 +387,39 @@
     },
     {
       "month": "2026-11",
-      "count": 129,
+      "count": 138,
       "types": {
-        "Property Violations": 16,
-        "Animal Services": 27,
-        "Illegal Dumping": 23,
-        "Trash  Recycling  Bulky Services": 11,
+        "Property Violations": 18,
+        "Animal Services": 28,
+        "Illegal Dumping": 25,
+        "Trash  Recycling  Bulky Services": 12,
         "Trees City Row": 1
       }
     },
     {
       "month": "2026-12",
-      "count": 0,
+      "count": 44,
       "types": {
-        "Property Violations": 0,
-        "Animal Services": 0,
-        "Illegal Dumping": 0,
-        "Trash  Recycling  Bulky Services": 0,
+        "Property Violations": 8,
+        "Animal Services": 8,
+        "Illegal Dumping": 11,
+        "Trash  Recycling  Bulky Services": 5,
         "Trees City Row": 0
       }
     }
   ],
   "channels": [
     {
-      "name": "Mobile app",
-      "count": 745
-    },
-    {
       "name": "Phone",
-      "count": 934
+      "count": 955
     },
     {
       "name": "Other / not specified",
-      "count": 415
+      "count": 429
+    },
+    {
+      "name": "Mobile app",
+      "count": 762
     }
   ],
   "stuck": [
@@ -1324,14 +1324,14 @@
     },
     {
       "month": "2026-08",
-      "count": 191,
+      "count": 192,
       "types": {
         "Other": 6,
         "Animal Services": 23,
         "A Pothole": 7,
         "Health Code Violations": 1,
         "Illegal Dumping": 42,
-        "Land Bank Issues": 1,
+        "Land Bank Issues": 2,
         "Parks and Recreation": 1,
         "Property Violations": 40,
         "Recycling Cart Program": 4,
@@ -1406,27 +1406,44 @@
     },
     {
       "month": "2026-11",
-      "count": 129,
+      "count": 138,
       "types": {
-        "Other": 4,
-        "Animal Services": 27,
+        "Animal Services": 28,
         "A Pothole": 4,
+        "Other": 3,
         "Health Code Violations": 1,
         "Healthy Homes": 1,
-        "Illegal Dumping": 23,
-        "Property Violations": 16,
-        "Recycling Cart Program": 6,
+        "Illegal Dumping": 25,
+        "Property Violations": 18,
+        "Recycling Cart Program": 7,
+        "Right-of-Way / Inspections": 1,
         "Solid Waste Services": 2,
         "Street Cleaning / Sweeping": 1,
         "Streetlights": 2,
         "Street Maintenance": 1,
-        "Tents or Sleeping Structures": 4,
+        "Tents or Sleeping Structures": 5,
         "Traffic Signs and Street Markings": 5,
-        "Trash Cart Program": 6,
-        "Trash  Recycling  Bulky Services": 11,
+        "Trash Cart Program": 7,
+        "Trash  Recycling  Bulky Services": 12,
         "Trees City Row": 1,
         "Vehicles and Parking": 4,
         "Water Service": 10
+      }
+    },
+    {
+      "month": "2026-12",
+      "count": 44,
+      "types": {
+        "Animal Services": 8,
+        "A Pothole": 1,
+        "Health Code Violations": 1,
+        "Illegal Dumping": 11,
+        "Property Violations": 8,
+        "Tents or Sleeping Structures": 1,
+        "Trash Cart Program": 3,
+        "Trash  Recycling  Bulky Services": 5,
+        "Water Service": 5,
+        "Zoning and Permits": 1
       }
     }
   ]
