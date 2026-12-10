@@ -1,15 +1,15 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-08T22:28:33.724Z",
+  "generatedAt": "2026-12-10T01:35:01.392Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2145,
-  "requests30": 143,
-  "requests90": 455,
+  "total": 2143,
+  "requests30": 138,
+  "requests90": 446,
   "counts": {
     "open": 396,
-    "resolved": 1603,
+    "resolved": 1601,
     "canceled": 146
   },
   "openOver60": 299,
@@ -58,9 +58,9 @@
     },
     {
       "type": "Water Service",
-      "count": 77,
+      "count": 76,
       "medianDays": 1,
-      "closedSample": 66,
+      "closedSample": 65,
       "cityMedianDays": 2
     },
     {
@@ -107,10 +107,10 @@
     },
     {
       "type": "Homeless Camp",
-      "count": 36,
-      "medianDays": 31,
-      "closedSample": 11,
-      "cityMedianDays": 9
+      "count": 35,
+      "medianDays": 20,
+      "closedSample": 10,
+      "cityMedianDays": 8.5
     },
     {
       "type": "Traffic Signs and Street Markings",
@@ -173,7 +173,7 @@
       "count": 14,
       "medianDays": 78,
       "closedSample": 5,
-      "cityMedianDays": 30.5
+      "cityMedianDays": 31
     },
     {
       "type": "Sidewalks and Curbs",
@@ -222,7 +222,7 @@
       "count": 6,
       "medianDays": 1,
       "closedSample": 6,
-      "cityMedianDays": 1.5
+      "cityMedianDays": 2
     },
     {
       "type": "Administration or Questions",
@@ -243,7 +243,7 @@
       "count": 2,
       "medianDays": 8.5,
       "closedSample": 2,
-      "cityMedianDays": 11
+      "cityMedianDays": 11.5
     },
     {
       "type": "311 Research and Investigation",
@@ -411,11 +411,11 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 954
+      "count": 953
     },
     {
       "name": "Other / not specified",
-      "count": 429
+      "count": 428
     },
     {
       "name": "Mobile app",

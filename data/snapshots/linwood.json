@@ -1,16 +1,16 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-08T22:28:32.021Z",
+  "generatedAt": "2026-12-10T01:35:00.179Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3688,
-  "requests30": 212,
-  "requests90": 703,
+  "total": 3677,
+  "requests30": 202,
+  "requests90": 696,
   "counts": {
     "open": 609,
-    "resolved": 2860,
-    "canceled": 219
+    "resolved": 2850,
+    "canceled": 218
   },
   "openOver60": 465,
   "types": [
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 526,
+      "count": 525,
       "medianDays": 0,
-      "closedSample": 406,
+      "closedSample": 405,
       "cityMedianDays": 0
     },
     {
@@ -37,16 +37,16 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 391,
+      "count": 389,
       "medianDays": 6,
-      "closedSample": 363,
+      "closedSample": 361,
       "cityMedianDays": 6
     },
     {
       "type": "Water Service",
-      "count": 151,
+      "count": 148,
       "medianDays": 2,
-      "closedSample": 143,
+      "closedSample": 140,
       "cityMedianDays": 2
     },
     {
@@ -79,17 +79,10 @@
     },
     {
       "type": "Sewer and Stormwater",
-      "count": 100,
+      "count": 99,
       "medianDays": 2,
-      "closedSample": 95,
+      "closedSample": 94,
       "cityMedianDays": 4
-    },
-    {
-      "type": "Recycling Cart Program",
-      "count": 92,
-      "medianDays": 10,
-      "closedSample": 78,
-      "cityMedianDays": 11
     },
     {
       "type": "Healthy Homes",
@@ -97,6 +90,13 @@
       "medianDays": 11,
       "closedSample": 85,
       "cityMedianDays": 9
+    },
+    {
+      "type": "Recycling Cart Program",
+      "count": 90,
+      "medianDays": 10,
+      "closedSample": 76,
+      "cityMedianDays": 11
     },
     {
       "type": "A Pothole",
@@ -149,7 +149,7 @@
     },
     {
       "type": "Traffic Signs and Street Markings",
-      "count": 32,
+      "count": 31,
       "medianDays": 5,
       "closedSample": 24,
       "cityMedianDays": 3
@@ -180,14 +180,14 @@
       "count": 27,
       "medianDays": 11,
       "closedSample": 14,
-      "cityMedianDays": 9
+      "cityMedianDays": 8.5
     },
     {
       "type": "Dangerous Buildings",
       "count": 24,
       "medianDays": 0,
       "closedSample": 4,
-      "cityMedianDays": 30.5
+      "cityMedianDays": 31
     },
     {
       "type": "Tents or Sleeping Structures",
@@ -260,13 +260,6 @@
       "cityMedianDays": 10
     },
     {
-      "type": "Public Safety",
-      "count": 4,
-      "medianDays": 2,
-      "closedSample": 2,
-      "cityMedianDays": 1.5
-    },
-    {
       "type": "Brush Special Collection Appointment Request",
       "count": 3,
       "medianDays": 11,
@@ -274,11 +267,18 @@
       "cityMedianDays": 12
     },
     {
+      "type": "Public Safety",
+      "count": 3,
+      "medianDays": 4,
+      "closedSample": 1,
+      "cityMedianDays": 2
+    },
+    {
       "type": "Bridge",
       "count": 2,
       "medianDays": 0,
       "closedSample": 2,
-      "cityMedianDays": 11
+      "cityMedianDays": 11.5
     },
     {
       "type": "Contract and Labor Violations",
@@ -446,15 +446,15 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 1987
+      "count": 1983
     },
     {
       "name": "Other / not specified",
-      "count": 825
+      "count": 821
     },
     {
       "name": "Mobile app",
-      "count": 876
+      "count": 873
     }
   ],
   "stuck": [

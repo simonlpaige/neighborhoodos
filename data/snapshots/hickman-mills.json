@@ -1,24 +1,24 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-08T22:28:35.129Z",
+  "generatedAt": "2026-12-10T01:35:02.520Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1120,
-  "requests30": 61,
-  "requests90": 230,
+  "total": 1117,
+  "requests30": 58,
+  "requests90": 229,
   "counts": {
     "open": 165,
-    "resolved": 910,
+    "resolved": 907,
     "canceled": 45
   },
   "openOver60": 126,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 221,
+      "count": 220,
       "medianDays": 1,
-      "closedSample": 219,
+      "closedSample": 218,
       "cityMedianDays": 1
     },
     {
@@ -51,9 +51,9 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 54,
+      "count": 53,
       "medianDays": 4,
-      "closedSample": 50,
+      "closedSample": 49,
       "cityMedianDays": 6
     },
     {
@@ -93,9 +93,9 @@
     },
     {
       "type": "Zoning and Permits",
-      "count": 19,
+      "count": 18,
       "medianDays": 17,
-      "closedSample": 10,
+      "closedSample": 9,
       "cityMedianDays": 21
     },
     {
@@ -187,7 +187,7 @@
       "count": 7,
       "medianDays": 1,
       "closedSample": 3,
-      "cityMedianDays": 9
+      "cityMedianDays": 8.5
     },
     {
       "type": "Brush Special Collection Appointment Request",
@@ -208,7 +208,7 @@
       "count": 3,
       "medianDays": 99.5,
       "closedSample": 2,
-      "cityMedianDays": 30.5
+      "cityMedianDays": 31
     },
     {
       "type": "Land Bank Issues",
@@ -250,7 +250,7 @@
       "count": 1,
       "medianDays": 3,
       "closedSample": 1,
-      "cityMedianDays": 1.5
+      "cityMedianDays": 2
     },
     {
       "type": "Graffiti",
@@ -403,16 +403,16 @@
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 209
-    },
-    {
       "name": "Phone",
-      "count": 640
+      "count": 639
     },
     {
       "name": "Mobile app",
       "count": 271
+    },
+    {
+      "name": "Other / not specified",
+      "count": 207
     }
   ],
   "stuck": [
