@@ -1,32 +1,25 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-10T01:35:01.392Z",
+  "generatedAt": "2026-12-11T04:30:22.154Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2143,
-  "requests30": 138,
-  "requests90": 446,
+  "total": 2136,
+  "requests30": 132,
+  "requests90": 440,
   "counts": {
     "open": 396,
-    "resolved": 1601,
+    "resolved": 1594,
     "canceled": 146
   },
   "openOver60": 299,
   "types": [
     {
       "type": "Property Violations",
-      "count": 425,
-      "medianDays": 50.5,
-      "closedSample": 174,
+      "count": 424,
+      "medianDays": 50,
+      "closedSample": 173,
       "cityMedianDays": 12
-    },
-    {
-      "type": "Animal Services",
-      "count": 321,
-      "medianDays": 0,
-      "closedSample": 256,
-      "cityMedianDays": 0
     },
     {
       "type": "Illegal Dumping",
@@ -34,6 +27,13 @@
       "medianDays": 4,
       "closedSample": 275,
       "cityMedianDays": 6
+    },
+    {
+      "type": "Animal Services",
+      "count": 319,
+      "medianDays": 0,
+      "closedSample": 254,
+      "cityMedianDays": 0
     },
     {
       "type": "Trash  Recycling  Bulky Services",
@@ -44,9 +44,9 @@
     },
     {
       "type": "Trees City Row",
-      "count": 98,
-      "medianDays": 3,
-      "closedSample": 79,
+      "count": 97,
+      "medianDays": 3.5,
+      "closedSample": 78,
       "cityMedianDays": 4
     },
     {
@@ -54,13 +54,13 @@
       "count": 78,
       "medianDays": 10,
       "closedSample": 60,
-      "cityMedianDays": 9
+      "cityMedianDays": 8
     },
     {
       "type": "Water Service",
-      "count": 76,
+      "count": 75,
       "medianDays": 1,
-      "closedSample": 65,
+      "closedSample": 64,
       "cityMedianDays": 2
     },
     {
@@ -110,14 +110,7 @@
       "count": 35,
       "medianDays": 20,
       "closedSample": 10,
-      "cityMedianDays": 8.5
-    },
-    {
-      "type": "Traffic Signs and Street Markings",
-      "count": 28,
-      "medianDays": 2,
-      "closedSample": 24,
-      "cityMedianDays": 3
+      "cityMedianDays": 8
     },
     {
       "type": "Health Code Violations",
@@ -125,6 +118,13 @@
       "medianDays": 3,
       "closedSample": 25,
       "cityMedianDays": 2
+    },
+    {
+      "type": "Traffic Signs and Street Markings",
+      "count": 27,
+      "medianDays": 2,
+      "closedSample": 23,
+      "cityMedianDays": 3
     },
     {
       "type": "Street Maintenance",
@@ -166,14 +166,14 @@
       "count": 14,
       "medianDays": 4,
       "closedSample": 12,
-      "cityMedianDays": 9
+      "cityMedianDays": 10
     },
     {
       "type": "Dangerous Buildings",
       "count": 14,
       "medianDays": 78,
       "closedSample": 5,
-      "cityMedianDays": 31
+      "cityMedianDays": 31.5
     },
     {
       "type": "Sidewalks and Curbs",
@@ -232,13 +232,6 @@
       "cityMedianDays": 2
     },
     {
-      "type": "Traffic Calming or Concerns",
-      "count": 3,
-      "medianDays": 5,
-      "closedSample": 3,
-      "cityMedianDays": 3
-    },
-    {
       "type": "Bridge",
       "count": 2,
       "medianDays": 8.5,
@@ -251,6 +244,13 @@
       "medianDays": 0.5,
       "closedSample": 2,
       "cityMedianDays": 1
+    },
+    {
+      "type": "Traffic Calming or Concerns",
+      "count": 2,
+      "medianDays": 5.5,
+      "closedSample": 2,
+      "cityMedianDays": 3
     },
     {
       "type": "Graffiti",
@@ -280,8 +280,8 @@
       "count": 149,
       "types": {
         "Property Violations": 22,
-        "Animal Services": 29,
         "Illegal Dumping": 16,
+        "Animal Services": 29,
         "Trash  Recycling  Bulky Services": 20,
         "Trees City Row": 0
       }
@@ -291,8 +291,8 @@
       "count": 175,
       "types": {
         "Property Violations": 38,
-        "Animal Services": 27,
         "Illegal Dumping": 21,
+        "Animal Services": 27,
         "Trash  Recycling  Bulky Services": 24,
         "Trees City Row": 0
       }
@@ -302,8 +302,8 @@
       "count": 167,
       "types": {
         "Property Violations": 37,
-        "Animal Services": 24,
         "Illegal Dumping": 8,
+        "Animal Services": 24,
         "Trash  Recycling  Bulky Services": 19,
         "Trees City Row": 1
       }
@@ -313,8 +313,8 @@
       "count": 202,
       "types": {
         "Property Violations": 41,
-        "Animal Services": 29,
         "Illegal Dumping": 26,
+        "Animal Services": 29,
         "Trash  Recycling  Bulky Services": 29,
         "Trees City Row": 8
       }
@@ -324,8 +324,8 @@
       "count": 214,
       "types": {
         "Property Violations": 34,
-        "Animal Services": 23,
         "Illegal Dumping": 40,
+        "Animal Services": 23,
         "Trash  Recycling  Bulky Services": 17,
         "Trees City Row": 15
       }
@@ -335,8 +335,8 @@
       "count": 235,
       "types": {
         "Property Violations": 47,
-        "Animal Services": 31,
         "Illegal Dumping": 45,
+        "Animal Services": 31,
         "Trash  Recycling  Bulky Services": 16,
         "Trees City Row": 22
       }
@@ -346,8 +346,8 @@
       "count": 210,
       "types": {
         "Property Violations": 65,
-        "Animal Services": 28,
         "Illegal Dumping": 34,
+        "Animal Services": 28,
         "Trash  Recycling  Bulky Services": 10,
         "Trees City Row": 15
       }
@@ -357,8 +357,8 @@
       "count": 192,
       "types": {
         "Property Violations": 40,
-        "Animal Services": 23,
         "Illegal Dumping": 42,
+        "Animal Services": 23,
         "Trash  Recycling  Bulky Services": 16,
         "Trees City Row": 8
       }
@@ -368,8 +368,8 @@
       "count": 183,
       "types": {
         "Property Violations": 48,
-        "Animal Services": 31,
         "Illegal Dumping": 17,
+        "Animal Services": 31,
         "Trash  Recycling  Bulky Services": 14,
         "Trees City Row": 21
       }
@@ -379,8 +379,8 @@
       "count": 150,
       "types": {
         "Property Violations": 21,
-        "Animal Services": 22,
         "Illegal Dumping": 28,
+        "Animal Services": 22,
         "Trash  Recycling  Bulky Services": 19,
         "Trees City Row": 3
       }
@@ -390,8 +390,8 @@
       "count": 138,
       "types": {
         "Property Violations": 18,
-        "Animal Services": 28,
         "Illegal Dumping": 25,
+        "Animal Services": 28,
         "Trash  Recycling  Bulky Services": 12,
         "Trees City Row": 1
       }
@@ -401,8 +401,8 @@
       "count": 44,
       "types": {
         "Property Violations": 8,
-        "Animal Services": 8,
         "Illegal Dumping": 11,
+        "Animal Services": 8,
         "Trash  Recycling  Bulky Services": 5,
         "Trees City Row": 0
       }
@@ -411,11 +411,11 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 953
+      "count": 947
     },
     {
       "name": "Other / not specified",
-      "count": 428
+      "count": 427
     },
     {
       "name": "Mobile app",

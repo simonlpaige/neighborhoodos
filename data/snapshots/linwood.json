@@ -1,24 +1,24 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-10T01:35:00.179Z",
+  "generatedAt": "2026-12-11T04:30:20.801Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3677,
-  "requests30": 202,
-  "requests90": 696,
+  "total": 3660,
+  "requests30": 185,
+  "requests90": 683,
   "counts": {
     "open": 609,
-    "resolved": 2850,
+    "resolved": 2833,
     "canceled": 218
   },
-  "openOver60": 465,
+  "openOver60": 468,
   "types": [
     {
       "type": "Property Violations",
-      "count": 850,
+      "count": 848,
       "medianDays": 10,
-      "closedSample": 405,
+      "closedSample": 403,
       "cityMedianDays": 12
     },
     {
@@ -30,44 +30,44 @@
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 409,
+      "count": 405,
       "medianDays": 1,
-      "closedSample": 406,
+      "closedSample": 402,
       "cityMedianDays": 1
     },
     {
       "type": "Illegal Dumping",
-      "count": 389,
+      "count": 386,
       "medianDays": 6,
-      "closedSample": 361,
+      "closedSample": 358,
       "cityMedianDays": 6
     },
     {
       "type": "Water Service",
-      "count": 148,
+      "count": 147,
       "medianDays": 2,
-      "closedSample": 140,
+      "closedSample": 139,
       "cityMedianDays": 2
     },
     {
       "type": "Trash Cart Program",
-      "count": 125,
+      "count": 123,
       "medianDays": 8,
-      "closedSample": 99,
-      "cityMedianDays": 9
-    },
-    {
-      "type": "Trees City Row",
-      "count": 108,
-      "medianDays": 2,
-      "closedSample": 87,
-      "cityMedianDays": 4
+      "closedSample": 97,
+      "cityMedianDays": 8
     },
     {
       "type": "Solid Waste Services",
       "count": 107,
       "medianDays": 2,
       "closedSample": 95,
+      "cityMedianDays": 4
+    },
+    {
+      "type": "Trees City Row",
+      "count": 107,
+      "medianDays": 2,
+      "closedSample": 86,
       "cityMedianDays": 4
     },
     {
@@ -89,13 +89,13 @@
       "count": 91,
       "medianDays": 11,
       "closedSample": 85,
-      "cityMedianDays": 9
+      "cityMedianDays": 10
     },
     {
       "type": "Recycling Cart Program",
-      "count": 90,
+      "count": 88,
       "medianDays": 10,
-      "closedSample": 76,
+      "closedSample": 74,
       "cityMedianDays": 11
     },
     {
@@ -114,9 +114,9 @@
     },
     {
       "type": "Land Bank Issues",
-      "count": 47,
-      "medianDays": 18.5,
-      "closedSample": 32,
+      "count": 46,
+      "medianDays": 16,
+      "closedSample": 31,
       "cityMedianDays": 12
     },
     {
@@ -169,25 +169,25 @@
       "cityMedianDays": 7
     },
     {
-      "type": "Streetlights",
-      "count": 27,
-      "medianDays": 1,
-      "closedSample": 27,
-      "cityMedianDays": 1
-    },
-    {
       "type": "Homeless Camp",
       "count": 27,
       "medianDays": 11,
       "closedSample": 14,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 8
+    },
+    {
+      "type": "Streetlights",
+      "count": 26,
+      "medianDays": 1,
+      "closedSample": 26,
+      "cityMedianDays": 1
     },
     {
       "type": "Dangerous Buildings",
       "count": 24,
       "medianDays": 0,
       "closedSample": 4,
-      "cityMedianDays": 31
+      "cityMedianDays": 31.5
     },
     {
       "type": "Tents or Sleeping Structures",
@@ -445,16 +445,16 @@
   ],
   "channels": [
     {
-      "name": "Phone",
-      "count": 1983
-    },
-    {
       "name": "Other / not specified",
-      "count": 821
+      "count": 819
     },
     {
       "name": "Mobile app",
-      "count": 873
+      "count": 870
+    },
+    {
+      "name": "Phone",
+      "count": 1971
     }
   ],
   "stuck": [
@@ -463,6 +463,12 @@
       "block": "3400 block of Highland Ave",
       "opened": "2026-07-14",
       "department": "PW Permits"
+    },
+    {
+      "issue": "Traffic Signals",
+      "block": "3100 block of Prospect Ave",
+      "opened": "2026-10-11",
+      "department": "PW Signals"
     }
   ],
   "privacy": "No household complaint locations, resident names, free text, coordinates, or individual animal / encampment records are published. Stuck list contains allowlisted public infrastructure only, rounded to a block.",

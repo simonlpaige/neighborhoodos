@@ -1,15 +1,15 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-10T01:35:02.520Z",
+  "generatedAt": "2026-12-11T04:30:23.001Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1117,
-  "requests30": 58,
-  "requests90": 229,
+  "total": 1115,
+  "requests30": 57,
+  "requests90": 227,
   "counts": {
     "open": 165,
-    "resolved": 907,
+    "resolved": 905,
     "canceled": 45
   },
   "openOver60": 126,
@@ -47,7 +47,7 @@
       "count": 56,
       "medianDays": 10,
       "closedSample": 56,
-      "cityMedianDays": 9
+      "cityMedianDays": 10
     },
     {
       "type": "Illegal Dumping",
@@ -65,9 +65,9 @@
     },
     {
       "type": "Sewer and Stormwater",
-      "count": 40,
-      "medianDays": 7,
-      "closedSample": 37,
+      "count": 39,
+      "medianDays": 6.5,
+      "closedSample": 36,
       "cityMedianDays": 4
     },
     {
@@ -86,9 +86,9 @@
     },
     {
       "type": "Street Maintenance",
-      "count": 35,
-      "medianDays": 6,
-      "closedSample": 25,
+      "count": 34,
+      "medianDays": 5,
+      "closedSample": 24,
       "cityMedianDays": 15
     },
     {
@@ -103,7 +103,7 @@
       "count": 18,
       "medianDays": 7,
       "closedSample": 15,
-      "cityMedianDays": 9
+      "cityMedianDays": 8
     },
     {
       "type": "Vehicles and Parking",
@@ -187,7 +187,7 @@
       "count": 7,
       "medianDays": 1,
       "closedSample": 3,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 8
     },
     {
       "type": "Brush Special Collection Appointment Request",
@@ -208,7 +208,7 @@
       "count": 3,
       "medianDays": 99.5,
       "closedSample": 2,
-      "cityMedianDays": 31
+      "cityMedianDays": 31.5
     },
     {
       "type": "Land Bank Issues",
@@ -404,7 +404,7 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 639
+      "count": 637
     },
     {
       "name": "Mobile app",
