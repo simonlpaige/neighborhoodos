@@ -1,18 +1,18 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-11T04:30:20.801Z",
+  "generatedAt": "2026-12-12T04:19:42.876Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3660,
-  "requests30": 185,
-  "requests90": 683,
+  "total": 3649,
+  "requests30": 181,
+  "requests90": 677,
   "counts": {
     "open": 609,
-    "resolved": 2833,
+    "resolved": 2822,
     "canceled": 218
   },
-  "openOver60": 468,
+  "openOver60": 469,
   "types": [
     {
       "type": "Property Violations",
@@ -23,23 +23,23 @@
     },
     {
       "type": "Animal Services",
-      "count": 525,
+      "count": 522,
       "medianDays": 0,
-      "closedSample": 405,
+      "closedSample": 402,
       "cityMedianDays": 0
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 405,
+      "count": 400,
       "medianDays": 1,
-      "closedSample": 402,
+      "closedSample": 397,
       "cityMedianDays": 1
     },
     {
       "type": "Illegal Dumping",
-      "count": 386,
+      "count": 385,
       "medianDays": 6,
-      "closedSample": 358,
+      "closedSample": 357,
       "cityMedianDays": 6
     },
     {
@@ -114,9 +114,9 @@
     },
     {
       "type": "Land Bank Issues",
-      "count": 46,
+      "count": 45,
       "medianDays": 16,
-      "closedSample": 31,
+      "closedSample": 30,
       "cityMedianDays": 12
     },
     {
@@ -127,18 +127,18 @@
       "cityMedianDays": 15
     },
     {
-      "type": "Sidewalks and Curbs",
-      "count": 37,
-      "medianDays": 5,
-      "closedSample": 33,
-      "cityMedianDays": 4
-    },
-    {
       "type": "Zoning and Permits",
       "count": 36,
       "medianDays": 14.5,
       "closedSample": 18,
       "cityMedianDays": 21
+    },
+    {
+      "type": "Sidewalks and Curbs",
+      "count": 36,
+      "medianDays": 5,
+      "closedSample": 32,
+      "cityMedianDays": 4
     },
     {
       "type": "Parks and Recreation",
@@ -445,16 +445,16 @@
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 819
-    },
-    {
       "name": "Mobile app",
-      "count": 870
+      "count": 868
     },
     {
       "name": "Phone",
-      "count": 1971
+      "count": 1964
+    },
+    {
+      "name": "Other / not specified",
+      "count": 817
     }
   ],
   "stuck": [

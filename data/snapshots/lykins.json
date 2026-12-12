@@ -1,18 +1,18 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-11T04:30:22.154Z",
+  "generatedAt": "2026-12-12T04:19:44.446Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2136,
-  "requests30": 132,
-  "requests90": 440,
+  "total": 2130,
+  "requests30": 122,
+  "requests90": 439,
   "counts": {
     "open": 396,
-    "resolved": 1594,
-    "canceled": 146
+    "resolved": 1589,
+    "canceled": 145
   },
-  "openOver60": 299,
+  "openOver60": 300,
   "types": [
     {
       "type": "Property Violations",
@@ -30,9 +30,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 319,
+      "count": 316,
       "medianDays": 0,
-      "closedSample": 254,
+      "closedSample": 251,
       "cityMedianDays": 0
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "type": "Trees City Row",
-      "count": 97,
+      "count": 96,
       "medianDays": 3.5,
       "closedSample": 78,
       "cityMedianDays": 4
@@ -65,9 +65,9 @@
     },
     {
       "type": "Vehicles and Parking",
-      "count": 69,
+      "count": 68,
       "medianDays": 6,
-      "closedSample": 66,
+      "closedSample": 65,
       "cityMedianDays": 6
     },
     {
@@ -107,9 +107,9 @@
     },
     {
       "type": "Homeless Camp",
-      "count": 35,
-      "medianDays": 20,
-      "closedSample": 10,
+      "count": 34,
+      "medianDays": 9,
+      "closedSample": 9,
       "cityMedianDays": 8
     },
     {
@@ -411,15 +411,15 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 947
-    },
-    {
-      "name": "Other / not specified",
-      "count": 427
+      "count": 943
     },
     {
       "name": "Mobile app",
-      "count": 762
+      "count": 761
+    },
+    {
+      "name": "Other / not specified",
+      "count": 426
     }
   ],
   "stuck": [
@@ -445,6 +445,12 @@
       "issue": "Street Maintenance",
       "block": "1300 block of Cleveland Ave",
       "opened": "2026-09-11",
+      "department": "PW Streets"
+    },
+    {
+      "issue": "Street Maintenance",
+      "block": "4100 block of E 6th St",
+      "opened": "2026-10-12",
       "department": "PW Streets"
     }
   ],

@@ -1,15 +1,15 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-11T04:30:23.001Z",
+  "generatedAt": "2026-12-12T04:19:45.128Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1115,
-  "requests30": 57,
-  "requests90": 227,
+  "total": 1113,
+  "requests30": 56,
+  "requests90": 226,
   "counts": {
     "open": 165,
-    "resolved": 905,
+    "resolved": 903,
     "canceled": 45
   },
   "openOver60": 126,
@@ -44,16 +44,16 @@
     },
     {
       "type": "Healthy Homes",
-      "count": 56,
+      "count": 55,
       "medianDays": 10,
-      "closedSample": 56,
+      "closedSample": 55,
       "cityMedianDays": 10
     },
     {
       "type": "Illegal Dumping",
-      "count": 53,
+      "count": 52,
       "medianDays": 4,
-      "closedSample": 49,
+      "closedSample": 48,
       "cityMedianDays": 6
     },
     {
@@ -404,7 +404,7 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 637
+      "count": 635
     },
     {
       "name": "Mobile app",
