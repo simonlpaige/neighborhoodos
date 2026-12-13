@@ -1,31 +1,31 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-12T04:19:42.876Z",
+  "generatedAt": "2026-12-13T03:02:03.987Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3649,
-  "requests30": 181,
-  "requests90": 677,
+  "total": 3637,
+  "requests30": 168,
+  "requests90": 673,
   "counts": {
     "open": 609,
-    "resolved": 2822,
-    "canceled": 218
+    "resolved": 2811,
+    "canceled": 217
   },
-  "openOver60": 469,
+  "openOver60": 477,
   "types": [
     {
       "type": "Property Violations",
-      "count": 848,
+      "count": 846,
       "medianDays": 10,
-      "closedSample": 403,
+      "closedSample": 401,
       "cityMedianDays": 12
     },
     {
       "type": "Animal Services",
-      "count": 522,
+      "count": 518,
       "medianDays": 0,
-      "closedSample": 402,
+      "closedSample": 399,
       "cityMedianDays": 0
     },
     {
@@ -37,9 +37,9 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 385,
+      "count": 383,
       "medianDays": 6,
-      "closedSample": 357,
+      "closedSample": 355,
       "cityMedianDays": 6
     },
     {
@@ -57,13 +57,6 @@
       "cityMedianDays": 8
     },
     {
-      "type": "Solid Waste Services",
-      "count": 107,
-      "medianDays": 2,
-      "closedSample": 95,
-      "cityMedianDays": 4
-    },
-    {
       "type": "Trees City Row",
       "count": 107,
       "medianDays": 2,
@@ -71,10 +64,17 @@
       "cityMedianDays": 4
     },
     {
+      "type": "Solid Waste Services",
+      "count": 105,
+      "medianDays": 2,
+      "closedSample": 93,
+      "cityMedianDays": 4
+    },
+    {
       "type": "Vehicles and Parking",
-      "count": 104,
+      "count": 103,
       "medianDays": 6,
-      "closedSample": 104,
+      "closedSample": 103,
       "cityMedianDays": 6
     },
     {
@@ -86,9 +86,9 @@
     },
     {
       "type": "Healthy Homes",
-      "count": 91,
-      "medianDays": 11,
-      "closedSample": 85,
+      "count": 90,
+      "medianDays": 11.5,
+      "closedSample": 84,
       "cityMedianDays": 10
     },
     {
@@ -278,7 +278,7 @@
       "count": 2,
       "medianDays": 0,
       "closedSample": 2,
-      "cityMedianDays": 11.5
+      "cityMedianDays": 12
     },
     {
       "type": "Contract and Labor Violations",
@@ -445,16 +445,16 @@
   ],
   "channels": [
     {
-      "name": "Mobile app",
-      "count": 868
+      "name": "Other / not specified",
+      "count": 815
     },
     {
       "name": "Phone",
-      "count": 1964
+      "count": 1958
     },
     {
-      "name": "Other / not specified",
-      "count": 817
+      "name": "Mobile app",
+      "count": 864
     }
   ],
   "stuck": [

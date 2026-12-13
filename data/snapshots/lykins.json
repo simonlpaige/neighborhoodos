@@ -1,18 +1,18 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-12T04:19:44.446Z",
+  "generatedAt": "2026-12-13T03:02:05.000Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2130,
-  "requests30": 122,
-  "requests90": 439,
+  "total": 2127,
+  "requests30": 111,
+  "requests90": 433,
   "counts": {
-    "open": 396,
-    "resolved": 1589,
-    "canceled": 145
+    "open": 395,
+    "resolved": 1588,
+    "canceled": 144
   },
-  "openOver60": 300,
+  "openOver60": 299,
   "types": [
     {
       "type": "Property Violations",
@@ -23,7 +23,7 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 321,
+      "count": 320,
       "medianDays": 4,
       "closedSample": 275,
       "cityMedianDays": 6
@@ -37,9 +37,9 @@
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 210,
+      "count": 209,
       "medianDays": 1,
-      "closedSample": 207,
+      "closedSample": 206,
       "cityMedianDays": 1
     },
     {
@@ -93,7 +93,7 @@
     },
     {
       "type": "Tents or Sleeping Structures",
-      "count": 44,
+      "count": 43,
       "medianDays": 3.5,
       "closedSample": 18,
       "cityMedianDays": 6
@@ -236,7 +236,7 @@
       "count": 2,
       "medianDays": 8.5,
       "closedSample": 2,
-      "cityMedianDays": 11.5
+      "cityMedianDays": 12
     },
     {
       "type": "311 Research and Investigation",
@@ -411,15 +411,15 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 943
-    },
-    {
-      "name": "Mobile app",
-      "count": 761
+      "count": 942
     },
     {
       "name": "Other / not specified",
       "count": 426
+    },
+    {
+      "name": "Mobile app",
+      "count": 759
     }
   ],
   "stuck": [
