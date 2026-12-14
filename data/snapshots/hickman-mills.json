@@ -1,18 +1,18 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-13T03:02:05.608Z",
+  "generatedAt": "2026-12-14T02:32:43.012Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1112,
+  "total": 1111,
   "requests30": 51,
-  "requests90": 225,
+  "requests90": 219,
   "counts": {
     "open": 165,
-    "resolved": 902,
+    "resolved": 901,
     "canceled": 45
   },
-  "openOver60": 129,
+  "openOver60": 131,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
@@ -79,9 +79,9 @@
     },
     {
       "type": "Solid Waste Services",
-      "count": 37,
+      "count": 36,
       "medianDays": 7,
-      "closedSample": 34,
+      "closedSample": 33,
       "cityMedianDays": 4
     },
     {
@@ -250,14 +250,14 @@
       "count": 1,
       "medianDays": 3,
       "closedSample": 1,
-      "cityMedianDays": 2
+      "cityMedianDays": 1.5
     },
     {
       "type": "Graffiti",
       "count": 1,
       "medianDays": null,
       "closedSample": 0,
-      "cityMedianDays": 17.5
+      "cityMedianDays": 13
     },
     {
       "type": "Tents/Sleeping Structures",
@@ -403,16 +403,16 @@
   ],
   "channels": [
     {
-      "name": "Phone",
-      "count": 634
-    },
-    {
       "name": "Mobile app",
       "count": 271
     },
     {
       "name": "Other / not specified",
       "count": 207
+    },
+    {
+      "name": "Phone",
+      "count": 633
     }
   ],
   "stuck": [

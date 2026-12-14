@@ -1,18 +1,18 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-13T03:02:05.000Z",
+  "generatedAt": "2026-12-14T02:32:41.646Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2127,
-  "requests30": 111,
-  "requests90": 433,
+  "total": 2124,
+  "requests30": 104,
+  "requests90": 423,
   "counts": {
     "open": 395,
-    "resolved": 1588,
+    "resolved": 1585,
     "canceled": 144
   },
-  "openOver60": 299,
+  "openOver60": 301,
   "types": [
     {
       "type": "Property Violations",
@@ -30,16 +30,16 @@
     },
     {
       "type": "Animal Services",
-      "count": 316,
+      "count": 314,
       "medianDays": 0,
-      "closedSample": 251,
+      "closedSample": 249,
       "cityMedianDays": 0
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 209,
+      "count": 208,
       "medianDays": 1,
-      "closedSample": 206,
+      "closedSample": 205,
       "cityMedianDays": 1
     },
     {
@@ -222,7 +222,7 @@
       "count": 6,
       "medianDays": 1,
       "closedSample": 6,
-      "cityMedianDays": 2
+      "cityMedianDays": 1.5
     },
     {
       "type": "Administration or Questions",
@@ -257,7 +257,7 @@
       "count": 1,
       "medianDays": null,
       "closedSample": 0,
-      "cityMedianDays": 17.5
+      "cityMedianDays": 13
     },
     {
       "type": "Brush Special Collection Appointment Request",
@@ -410,12 +410,12 @@
   ],
   "channels": [
     {
-      "name": "Phone",
-      "count": 942
-    },
-    {
       "name": "Other / not specified",
       "count": 426
+    },
+    {
+      "name": "Phone",
+      "count": 939
     },
     {
       "name": "Mobile app",

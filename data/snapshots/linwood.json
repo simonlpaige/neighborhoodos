@@ -1,18 +1,18 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "sourceMax": "2026-12-07",
-  "generatedAt": "2026-12-13T03:02:03.987Z",
+  "generatedAt": "2026-12-14T02:32:40.717Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3637,
-  "requests30": 168,
-  "requests90": 673,
+  "total": 3631,
+  "requests30": 163,
+  "requests90": 658,
   "counts": {
     "open": 609,
-    "resolved": 2811,
+    "resolved": 2805,
     "canceled": 217
   },
-  "openOver60": 477,
+  "openOver60": 478,
   "types": [
     {
       "type": "Property Violations",
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 518,
+      "count": 515,
       "medianDays": 0,
-      "closedSample": 399,
+      "closedSample": 396,
       "cityMedianDays": 0
     },
     {
@@ -51,9 +51,9 @@
     },
     {
       "type": "Trash Cart Program",
-      "count": 123,
+      "count": 122,
       "medianDays": 8,
-      "closedSample": 97,
+      "closedSample": 96,
       "cityMedianDays": 8
     },
     {
@@ -79,9 +79,9 @@
     },
     {
       "type": "Sewer and Stormwater",
-      "count": 99,
+      "count": 98,
       "medianDays": 2,
-      "closedSample": 94,
+      "closedSample": 93,
       "cityMedianDays": 4
     },
     {
@@ -93,9 +93,9 @@
     },
     {
       "type": "Recycling Cart Program",
-      "count": 88,
+      "count": 87,
       "medianDays": 10,
-      "closedSample": 74,
+      "closedSample": 73,
       "cityMedianDays": 11
     },
     {
@@ -271,7 +271,7 @@
       "count": 3,
       "medianDays": 4,
       "closedSample": 1,
-      "cityMedianDays": 2
+      "cityMedianDays": 1.5
     },
     {
       "type": "Bridge",
@@ -306,7 +306,7 @@
       "count": 1,
       "medianDays": null,
       "closedSample": 0,
-      "cityMedianDays": 17.5
+      "cityMedianDays": 13
     }
   ],
   "trend": [
@@ -445,16 +445,16 @@
   ],
   "channels": [
     {
+      "name": "Mobile app",
+      "count": 862
+    },
+    {
       "name": "Other / not specified",
-      "count": 815
+      "count": 814
     },
     {
       "name": "Phone",
-      "count": 1958
-    },
-    {
-      "name": "Mobile app",
-      "count": 864
+      "count": 1955
     }
   ],
   "stuck": [
