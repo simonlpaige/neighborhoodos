@@ -1,38 +1,38 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-16T05:05:38.568Z",
+  "generatedAt": "2026-12-16T20:20:54.531Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1127,
-  "requests30": 68,
-  "requests90": 228,
+  "total": 1121,
+  "requests30": 67,
+  "requests90": 224,
   "counts": {
     "open": 174,
-    "resolved": 907,
+    "resolved": 901,
     "canceled": 46
   },
   "openOver60": 131,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 220,
+      "count": 219,
       "medianDays": 1,
-      "closedSample": 215,
+      "closedSample": 214,
       "cityMedianDays": 1
     },
     {
       "type": "Animal Services",
-      "count": 201,
+      "count": 200,
       "medianDays": 1,
-      "closedSample": 152,
+      "closedSample": 151,
       "cityMedianDays": 0
     },
     {
       "type": "Property Violations",
-      "count": 146,
+      "count": 144,
       "medianDays": 6,
-      "closedSample": 49,
+      "closedSample": 47,
       "cityMedianDays": 12
     },
     {
@@ -51,9 +51,9 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 52,
+      "count": 51,
       "medianDays": 4,
-      "closedSample": 48,
+      "closedSample": 47,
       "cityMedianDays": 6
     },
     {
@@ -79,9 +79,9 @@
     },
     {
       "type": "Solid Waste Services",
-      "count": 36,
+      "count": 35,
       "medianDays": 7,
-      "closedSample": 33,
+      "closedSample": 32,
       "cityMedianDays": 4
     },
     {
@@ -103,7 +103,7 @@
       "count": 18,
       "medianDays": 12,
       "closedSample": 10,
-      "cityMedianDays": 20
+      "cityMedianDays": 21
     },
     {
       "type": "Vehicles and Parking",
@@ -264,7 +264,7 @@
       "count": 1,
       "medianDays": null,
       "closedSample": 0,
-      "cityMedianDays": 9
+      "cityMedianDays": 8.5
     }
   ],
   "trend": [
@@ -403,16 +403,16 @@
   ],
   "channels": [
     {
-      "name": "Mobile app",
-      "count": 274
+      "name": "Other / not specified",
+      "count": 205
     },
     {
       "name": "Phone",
-      "count": 646
+      "count": 643
     },
     {
-      "name": "Other / not specified",
-      "count": 207
+      "name": "Mobile app",
+      "count": 273
     }
   ],
   "stuck": [

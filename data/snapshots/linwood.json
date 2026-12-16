@@ -1,31 +1,31 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-16T05:05:30.772Z",
+  "generatedAt": "2026-12-16T20:20:52.930Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3699,
-  "requests30": 232,
-  "requests90": 705,
+  "total": 3685,
+  "requests30": 226,
+  "requests90": 698,
   "counts": {
-    "open": 628,
-    "resolved": 2850,
-    "canceled": 221
+    "open": 627,
+    "resolved": 2838,
+    "canceled": 220
   },
-  "openOver60": 483,
+  "openOver60": 485,
   "types": [
     {
       "type": "Property Violations",
-      "count": 859,
+      "count": 856,
       "medianDays": 10,
-      "closedSample": 402,
+      "closedSample": 400,
       "cityMedianDays": 12
     },
     {
       "type": "Animal Services",
-      "count": 532,
+      "count": 529,
       "medianDays": 0,
-      "closedSample": 409,
+      "closedSample": 406,
       "cityMedianDays": 0
     },
     {
@@ -44,16 +44,16 @@
     },
     {
       "type": "Water Service",
-      "count": 150,
+      "count": 148,
       "medianDays": 2,
-      "closedSample": 141,
+      "closedSample": 139,
       "cityMedianDays": 2
     },
     {
       "type": "Trash Cart Program",
-      "count": 125,
+      "count": 123,
       "medianDays": 8,
-      "closedSample": 96,
+      "closedSample": 95,
       "cityMedianDays": 8
     },
     {
@@ -93,9 +93,9 @@
     },
     {
       "type": "Recycling Cart Program",
-      "count": 88,
+      "count": 87,
       "medianDays": 10,
-      "closedSample": 73,
+      "closedSample": 72,
       "cityMedianDays": 11
     },
     {
@@ -131,7 +131,7 @@
       "count": 38,
       "medianDays": 14.5,
       "closedSample": 18,
-      "cityMedianDays": 20
+      "cityMedianDays": 21
     },
     {
       "type": "Sidewalks and Curbs",
@@ -169,18 +169,18 @@
       "cityMedianDays": 7
     },
     {
-      "type": "Streetlights",
-      "count": 27,
-      "medianDays": 1,
-      "closedSample": 27,
-      "cityMedianDays": 1
-    },
-    {
       "type": "Homeless Camp",
       "count": 27,
       "medianDays": 11,
       "closedSample": 14,
       "cityMedianDays": 8
+    },
+    {
+      "type": "Streetlights",
+      "count": 25,
+      "medianDays": 1,
+      "closedSample": 25,
+      "cityMedianDays": 1
     },
     {
       "type": "Dangerous Buildings",
@@ -226,9 +226,9 @@
     },
     {
       "type": "311 Research and Investigation",
-      "count": 9,
+      "count": 8,
       "medianDays": 3,
-      "closedSample": 9,
+      "closedSample": 8,
       "cityMedianDays": 1
     },
     {
@@ -236,7 +236,7 @@
       "count": 7,
       "medianDays": 1,
       "closedSample": 5,
-      "cityMedianDays": 9
+      "cityMedianDays": 8.5
     },
     {
       "type": "Leaf and Brush Curbside Pickup",
@@ -446,15 +446,15 @@
   "channels": [
     {
       "name": "Other / not specified",
-      "count": 828
+      "count": 823
     },
     {
       "name": "Phone",
-      "count": 1996
+      "count": 1988
     },
     {
       "name": "Mobile app",
-      "count": 875
+      "count": 874
     }
   ],
   "stuck": [

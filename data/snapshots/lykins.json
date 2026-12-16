@@ -1,24 +1,24 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-16T05:05:34.148Z",
+  "generatedAt": "2026-12-16T20:20:53.993Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2176,
-  "requests30": 155,
-  "requests90": 459,
+  "total": 2173,
+  "requests30": 149,
+  "requests90": 451,
   "counts": {
-    "open": 402,
-    "resolved": 1623,
+    "open": 400,
+    "resolved": 1622,
     "canceled": 151
   },
-  "openOver60": 304,
+  "openOver60": 305,
   "types": [
     {
       "type": "Property Violations",
-      "count": 431,
-      "medianDays": 50,
-      "closedSample": 173,
+      "count": 430,
+      "medianDays": 49.5,
+      "closedSample": 172,
       "cityMedianDays": 12
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "type": "Trash Cart Program",
-      "count": 82,
+      "count": 81,
       "medianDays": 10,
       "closedSample": 60,
       "cityMedianDays": 8
@@ -79,7 +79,7 @@
     },
     {
       "type": "Recycling Cart Program",
-      "count": 50,
+      "count": 49,
       "medianDays": 14,
       "closedSample": 36,
       "cityMedianDays": 11
@@ -138,7 +138,7 @@
       "count": 23,
       "medianDays": 28,
       "closedSample": 13,
-      "cityMedianDays": 20
+      "cityMedianDays": 21
     },
     {
       "type": "Land Bank Issues",
@@ -201,7 +201,7 @@
       "count": 10,
       "medianDays": 3,
       "closedSample": 5,
-      "cityMedianDays": 9
+      "cityMedianDays": 8.5
     },
     {
       "type": "Right-of-Way / Inspections",
@@ -410,16 +410,16 @@
   ],
   "channels": [
     {
-      "name": "Phone",
-      "count": 969
+      "name": "Mobile app",
+      "count": 774
     },
     {
       "name": "Other / not specified",
-      "count": 433
+      "count": 432
     },
     {
-      "name": "Mobile app",
-      "count": 774
+      "name": "Phone",
+      "count": 967
     }
   ],
   "stuck": [
