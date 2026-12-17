@@ -1,15 +1,15 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-16T20:20:54.531Z",
+  "generatedAt": "2026-12-17T17:15:28.365Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1121,
-  "requests30": 67,
-  "requests90": 224,
+  "total": 1116,
+  "requests30": 65,
+  "requests90": 215,
   "counts": {
     "open": 174,
-    "resolved": 901,
+    "resolved": 896,
     "canceled": 46
   },
   "openOver60": 131,
@@ -23,16 +23,16 @@
     },
     {
       "type": "Animal Services",
-      "count": 200,
+      "count": 199,
       "medianDays": 1,
-      "closedSample": 151,
+      "closedSample": 150,
       "cityMedianDays": 0
     },
     {
       "type": "Property Violations",
-      "count": 144,
+      "count": 143,
       "medianDays": 6,
-      "closedSample": 47,
+      "closedSample": 46,
       "cityMedianDays": 12
     },
     {
@@ -44,16 +44,16 @@
     },
     {
       "type": "Healthy Homes",
-      "count": 56,
+      "count": 55,
       "medianDays": 10,
-      "closedSample": 56,
-      "cityMedianDays": 9
+      "closedSample": 55,
+      "cityMedianDays": 10
     },
     {
       "type": "Illegal Dumping",
-      "count": 51,
+      "count": 50,
       "medianDays": 4,
-      "closedSample": 47,
+      "closedSample": 46,
       "cityMedianDays": 6
     },
     {
@@ -155,13 +155,6 @@
       "cityMedianDays": 11
     },
     {
-      "type": "Traffic Signs and Street Markings",
-      "count": 9,
-      "medianDays": 5,
-      "closedSample": 9,
-      "cityMedianDays": 3
-    },
-    {
       "type": "Street Cleaning / Sweeping",
       "count": 9,
       "medianDays": 7,
@@ -183,11 +176,18 @@
       "cityMedianDays": 2
     },
     {
+      "type": "Traffic Signs and Street Markings",
+      "count": 8,
+      "medianDays": 5.5,
+      "closedSample": 8,
+      "cityMedianDays": 3
+    },
+    {
       "type": "Homeless Camp",
       "count": 7,
       "medianDays": 1,
       "closedSample": 3,
-      "cityMedianDays": 8
+      "cityMedianDays": 7
     },
     {
       "type": "Brush Special Collection Appointment Request",
@@ -215,7 +215,7 @@
       "count": 3,
       "medianDays": 99.5,
       "closedSample": 2,
-      "cityMedianDays": 31.5
+      "cityMedianDays": 31
     },
     {
       "type": "Land Bank Issues",
@@ -403,12 +403,12 @@
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 205
+      "name": "Phone",
+      "count": 639
     },
     {
-      "name": "Phone",
-      "count": 643
+      "name": "Other / not specified",
+      "count": 204
     },
     {
       "name": "Mobile app",

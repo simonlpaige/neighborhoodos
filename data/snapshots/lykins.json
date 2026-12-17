@@ -1,38 +1,38 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-16T20:20:53.993Z",
+  "generatedAt": "2026-12-17T17:15:26.242Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2173,
-  "requests30": 149,
-  "requests90": 451,
+  "total": 2164,
+  "requests30": 146,
+  "requests90": 440,
   "counts": {
-    "open": 400,
-    "resolved": 1622,
+    "open": 399,
+    "resolved": 1614,
     "canceled": 151
   },
-  "openOver60": 305,
+  "openOver60": 304,
   "types": [
     {
       "type": "Property Violations",
-      "count": 430,
-      "medianDays": 49.5,
-      "closedSample": 172,
+      "count": 429,
+      "medianDays": 49,
+      "closedSample": 171,
       "cityMedianDays": 12
     },
     {
       "type": "Animal Services",
-      "count": 325,
+      "count": 323,
       "medianDays": 0,
-      "closedSample": 259,
+      "closedSample": 257,
       "cityMedianDays": 0
     },
     {
       "type": "Illegal Dumping",
-      "count": 319,
-      "medianDays": 5,
-      "closedSample": 279,
+      "count": 316,
+      "medianDays": 4.5,
+      "closedSample": 276,
       "cityMedianDays": 6
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "type": "Trash Cart Program",
-      "count": 81,
+      "count": 80,
       "medianDays": 10,
       "closedSample": 60,
       "cityMedianDays": 8
@@ -110,7 +110,7 @@
       "count": 34,
       "medianDays": 9,
       "closedSample": 9,
-      "cityMedianDays": 8
+      "cityMedianDays": 7
     },
     {
       "type": "Health Code Violations",
@@ -162,18 +162,11 @@
       "cityMedianDays": 4
     },
     {
-      "type": "Healthy Homes",
-      "count": 14,
-      "medianDays": 4,
-      "closedSample": 12,
-      "cityMedianDays": 9
-    },
-    {
       "type": "Dangerous Buildings",
       "count": 14,
       "medianDays": 78,
       "closedSample": 5,
-      "cityMedianDays": 31.5
+      "cityMedianDays": 31
     },
     {
       "type": "Sidewalks and Curbs",
@@ -181,6 +174,13 @@
       "medianDays": 4,
       "closedSample": 13,
       "cityMedianDays": 4
+    },
+    {
+      "type": "Healthy Homes",
+      "count": 13,
+      "medianDays": 6,
+      "closedSample": 11,
+      "cityMedianDays": 10
     },
     {
       "type": "Street Cleaning / Sweeping",
@@ -239,13 +239,6 @@
       "cityMedianDays": 1
     },
     {
-      "type": "Bridge",
-      "count": 2,
-      "medianDays": 8.5,
-      "closedSample": 2,
-      "cityMedianDays": 12
-    },
-    {
       "type": "Traffic Calming or Concerns",
       "count": 2,
       "medianDays": 5.5,
@@ -258,6 +251,13 @@
       "medianDays": null,
       "closedSample": 0,
       "cityMedianDays": 13
+    },
+    {
+      "type": "Bridge",
+      "count": 1,
+      "medianDays": 17,
+      "closedSample": 1,
+      "cityMedianDays": 12
     },
     {
       "type": "Brush Special Collection Appointment Request",
@@ -410,16 +410,16 @@
   ],
   "channels": [
     {
-      "name": "Mobile app",
-      "count": 774
+      "name": "Phone",
+      "count": 964
     },
     {
       "name": "Other / not specified",
-      "count": 432
+      "count": 429
     },
     {
-      "name": "Phone",
-      "count": 967
+      "name": "Mobile app",
+      "count": 771
     }
   ],
   "stuck": [
