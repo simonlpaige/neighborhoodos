@@ -1,59 +1,59 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-19",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-17T17:15:24.718Z",
+  "generatedAt": "2026-12-19T15:57:11.794Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3669,
-  "requests30": 219,
-  "requests90": 693,
+  "total": 3638,
+  "requests30": 198,
+  "requests90": 691,
   "counts": {
-    "open": 626,
-    "resolved": 2823,
-    "canceled": 220
+    "open": 623,
+    "resolved": 2796,
+    "canceled": 219
   },
-  "openOver60": 484,
+  "openOver60": 485,
   "types": [
     {
       "type": "Property Violations",
-      "count": 854,
-      "medianDays": 10.5,
-      "closedSample": 398,
+      "count": 849,
+      "medianDays": 11,
+      "closedSample": 395,
       "cityMedianDays": 12
     },
     {
       "type": "Animal Services",
-      "count": 528,
+      "count": 521,
       "medianDays": 0,
-      "closedSample": 405,
+      "closedSample": 398,
       "cityMedianDays": 0
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 402,
+      "count": 396,
       "medianDays": 1,
-      "closedSample": 399,
+      "closedSample": 393,
       "cityMedianDays": 1
     },
     {
       "type": "Illegal Dumping",
-      "count": 391,
+      "count": 386,
       "medianDays": 6,
-      "closedSample": 361,
+      "closedSample": 356,
       "cityMedianDays": 6
     },
     {
       "type": "Water Service",
-      "count": 147,
+      "count": 146,
       "medianDays": 2,
       "closedSample": 138,
       "cityMedianDays": 2
     },
     {
       "type": "Trash Cart Program",
-      "count": 120,
+      "count": 119,
       "medianDays": 8,
-      "closedSample": 92,
+      "closedSample": 91,
       "cityMedianDays": 8
     },
     {
@@ -65,16 +65,16 @@
     },
     {
       "type": "Solid Waste Services",
-      "count": 106,
+      "count": 105,
       "medianDays": 2,
-      "closedSample": 94,
+      "closedSample": 93,
       "cityMedianDays": 4
     },
     {
       "type": "Vehicles and Parking",
-      "count": 105,
+      "count": 104,
       "medianDays": 6,
-      "closedSample": 103,
+      "closedSample": 102,
       "cityMedianDays": 6
     },
     {
@@ -107,9 +107,9 @@
     },
     {
       "type": "Traffic Signals",
-      "count": 67,
+      "count": 66,
       "medianDays": 1,
-      "closedSample": 63,
+      "closedSample": 62,
       "cityMedianDays": 1
     },
     {
@@ -131,7 +131,7 @@
       "count": 38,
       "medianDays": 14.5,
       "closedSample": 18,
-      "cityMedianDays": 21
+      "cityMedianDays": 20
     },
     {
       "type": "Sidewalks and Curbs",
@@ -173,7 +173,7 @@
       "count": 27,
       "medianDays": 11,
       "closedSample": 14,
-      "cityMedianDays": 7
+      "cityMedianDays": 6.5
     },
     {
       "type": "Streetlights",
@@ -183,18 +183,18 @@
       "cityMedianDays": 1
     },
     {
-      "type": "Dangerous Buildings",
-      "count": 23,
-      "medianDays": 0,
-      "closedSample": 4,
-      "cityMedianDays": 31
-    },
-    {
       "type": "Tents or Sleeping Structures",
       "count": 23,
       "medianDays": 12,
       "closedSample": 12,
       "cityMedianDays": 6
+    },
+    {
+      "type": "Dangerous Buildings",
+      "count": 22,
+      "medianDays": 0,
+      "closedSample": 4,
+      "cityMedianDays": 32
     },
     {
       "type": "Food Safety",
@@ -239,13 +239,6 @@
       "cityMedianDays": 8.5
     },
     {
-      "type": "Leaf and Brush Curbside Pickup",
-      "count": 6,
-      "medianDays": 2.5,
-      "closedSample": 4,
-      "cityMedianDays": 1
-    },
-    {
       "type": "Snow",
       "count": 6,
       "medianDays": 1,
@@ -257,7 +250,14 @@
       "count": 6,
       "medianDays": 25.5,
       "closedSample": 4,
-      "cityMedianDays": 10
+      "cityMedianDays": 9.5
+    },
+    {
+      "type": "Leaf and Brush Curbside Pickup",
+      "count": 4,
+      "medianDays": 2.5,
+      "closedSample": 2,
+      "cityMedianDays": 1
     },
     {
       "type": "Brush Special Collection Appointment Request",
@@ -445,16 +445,16 @@
   ],
   "channels": [
     {
-      "name": "Mobile app",
-      "count": 871
+      "name": "Other / not specified",
+      "count": 809
     },
     {
       "name": "Phone",
-      "count": 1979
+      "count": 1965
     },
     {
-      "name": "Other / not specified",
-      "count": 819
+      "name": "Mobile app",
+      "count": 864
     }
   ],
   "stuck": [

@@ -1,31 +1,31 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-19",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-17T17:15:28.365Z",
+  "generatedAt": "2026-12-19T15:57:13.515Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1116,
-  "requests30": 65,
+  "total": 1111,
+  "requests30": 63,
   "requests90": 215,
   "counts": {
     "open": 174,
-    "resolved": 896,
+    "resolved": 891,
     "canceled": 46
   },
-  "openOver60": 131,
+  "openOver60": 132,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 219,
+      "count": 218,
       "medianDays": 1,
-      "closedSample": 214,
+      "closedSample": 213,
       "cityMedianDays": 1
     },
     {
       "type": "Animal Services",
-      "count": 199,
+      "count": 198,
       "medianDays": 1,
-      "closedSample": 150,
+      "closedSample": 149,
       "cityMedianDays": 0
     },
     {
@@ -44,9 +44,9 @@
     },
     {
       "type": "Healthy Homes",
-      "count": 55,
-      "medianDays": 10,
-      "closedSample": 55,
+      "count": 54,
+      "medianDays": 10.5,
+      "closedSample": 54,
       "cityMedianDays": 10
     },
     {
@@ -100,10 +100,10 @@
     },
     {
       "type": "Zoning and Permits",
-      "count": 18,
-      "medianDays": 12,
-      "closedSample": 10,
-      "cityMedianDays": 21
+      "count": 17,
+      "medianDays": 7,
+      "closedSample": 9,
+      "cityMedianDays": 20
     },
     {
       "type": "Vehicles and Parking",
@@ -127,13 +127,6 @@
       "cityMedianDays": 2
     },
     {
-      "type": "Traffic Signals",
-      "count": 11,
-      "medianDays": 1,
-      "closedSample": 11,
-      "cityMedianDays": 1
-    },
-    {
       "type": "Streetlights",
       "count": 11,
       "medianDays": 1,
@@ -153,6 +146,13 @@
       "medianDays": 15,
       "closedSample": 7,
       "cityMedianDays": 11
+    },
+    {
+      "type": "Traffic Signals",
+      "count": 10,
+      "medianDays": 1,
+      "closedSample": 10,
+      "cityMedianDays": 1
     },
     {
       "type": "Street Cleaning / Sweeping",
@@ -187,7 +187,7 @@
       "count": 7,
       "medianDays": 1,
       "closedSample": 3,
-      "cityMedianDays": 7
+      "cityMedianDays": 6.5
     },
     {
       "type": "Brush Special Collection Appointment Request",
@@ -215,7 +215,7 @@
       "count": 3,
       "medianDays": 99.5,
       "closedSample": 2,
-      "cityMedianDays": 31
+      "cityMedianDays": 32
     },
     {
       "type": "Land Bank Issues",
@@ -403,16 +403,16 @@
   ],
   "channels": [
     {
+      "name": "Mobile app",
+      "count": 272
+    },
+    {
       "name": "Phone",
-      "count": 639
+      "count": 636
     },
     {
       "name": "Other / not specified",
-      "count": 204
-    },
-    {
-      "name": "Mobile app",
-      "count": 273
+      "count": 203
     }
   ],
   "stuck": [

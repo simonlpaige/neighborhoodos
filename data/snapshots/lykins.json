@@ -1,18 +1,18 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-19",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-17T17:15:26.242Z",
+  "generatedAt": "2026-12-19T15:57:12.842Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2164,
-  "requests30": 146,
-  "requests90": 440,
+  "total": 2152,
+  "requests30": 134,
+  "requests90": 436,
   "counts": {
     "open": 399,
-    "resolved": 1614,
+    "resolved": 1602,
     "canceled": 151
   },
-  "openOver60": 304,
+  "openOver60": 311,
   "types": [
     {
       "type": "Property Violations",
@@ -23,23 +23,23 @@
     },
     {
       "type": "Animal Services",
-      "count": 323,
+      "count": 321,
       "medianDays": 0,
-      "closedSample": 257,
+      "closedSample": 255,
       "cityMedianDays": 0
     },
     {
       "type": "Illegal Dumping",
-      "count": 316,
-      "medianDays": 4.5,
-      "closedSample": 276,
+      "count": 315,
+      "medianDays": 4,
+      "closedSample": 275,
       "cityMedianDays": 6
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 214,
+      "count": 212,
       "medianDays": 1,
-      "closedSample": 211,
+      "closedSample": 209,
       "cityMedianDays": 1
     },
     {
@@ -58,16 +58,16 @@
     },
     {
       "type": "Trash Cart Program",
-      "count": 80,
+      "count": 78,
       "medianDays": 10,
-      "closedSample": 60,
+      "closedSample": 58,
       "cityMedianDays": 8
     },
     {
       "type": "Vehicles and Parking",
-      "count": 69,
+      "count": 68,
       "medianDays": 6,
-      "closedSample": 65,
+      "closedSample": 64,
       "cityMedianDays": 6
     },
     {
@@ -79,16 +79,16 @@
     },
     {
       "type": "Recycling Cart Program",
-      "count": 49,
+      "count": 48,
       "medianDays": 14,
-      "closedSample": 36,
+      "closedSample": 35,
       "cityMedianDays": 11
     },
     {
       "type": "Solid Waste Services",
-      "count": 48,
-      "medianDays": 1.5,
-      "closedSample": 46,
+      "count": 47,
+      "medianDays": 2,
+      "closedSample": 45,
       "cityMedianDays": 4
     },
     {
@@ -110,7 +110,7 @@
       "count": 34,
       "medianDays": 9,
       "closedSample": 9,
-      "cityMedianDays": 7
+      "cityMedianDays": 6.5
     },
     {
       "type": "Health Code Violations",
@@ -138,7 +138,7 @@
       "count": 23,
       "medianDays": 28,
       "closedSample": 13,
-      "cityMedianDays": 21
+      "cityMedianDays": 20
     },
     {
       "type": "Land Bank Issues",
@@ -162,18 +162,18 @@
       "cityMedianDays": 4
     },
     {
-      "type": "Dangerous Buildings",
-      "count": 14,
-      "medianDays": 78,
-      "closedSample": 5,
-      "cityMedianDays": 31
-    },
-    {
       "type": "Sidewalks and Curbs",
       "count": 14,
       "medianDays": 4,
       "closedSample": 13,
       "cityMedianDays": 4
+    },
+    {
+      "type": "Dangerous Buildings",
+      "count": 13,
+      "medianDays": 86.5,
+      "closedSample": 4,
+      "cityMedianDays": 32
     },
     {
       "type": "Healthy Homes",
@@ -211,16 +211,16 @@
       "cityMedianDays": 7
     },
     {
-      "type": "Food Safety",
-      "count": 7,
-      "medianDays": 4,
-      "closedSample": 7,
-      "cityMedianDays": 2
-    },
-    {
       "type": "Public Safety",
       "count": 6,
       "medianDays": 1,
+      "closedSample": 6,
+      "cityMedianDays": 2
+    },
+    {
+      "type": "Food Safety",
+      "count": 6,
+      "medianDays": 3.5,
       "closedSample": 6,
       "cityMedianDays": 2
     },
@@ -271,7 +271,7 @@
       "count": 1,
       "medianDays": 39,
       "closedSample": 1,
-      "cityMedianDays": 10
+      "cityMedianDays": 9.5
     }
   ],
   "trend": [
@@ -411,15 +411,15 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 964
+      "count": 954
     },
     {
       "name": "Other / not specified",
-      "count": 429
+      "count": 428
     },
     {
       "name": "Mobile app",
-      "count": 771
+      "count": 770
     }
   ],
   "stuck": [
@@ -451,6 +451,12 @@
       "issue": "Street Maintenance",
       "block": "4100 block of E 6th St",
       "opened": "2026-10-12",
+      "department": "PW Streets"
+    },
+    {
+      "issue": "Street Maintenance",
+      "block": "3700 block of E 6th St",
+      "opened": "2026-10-20",
       "department": "PW Streets"
     }
   ],
