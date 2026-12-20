@@ -1,24 +1,24 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-19T15:57:12.842Z",
+  "generatedAt": "2026-12-20T16:13:49.862Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2152,
-  "requests30": 134,
-  "requests90": 436,
+  "total": 2149,
+  "requests30": 128,
+  "requests90": 432,
   "counts": {
     "open": 399,
-    "resolved": 1602,
+    "resolved": 1599,
     "canceled": 151
   },
-  "openOver60": 311,
+  "openOver60": 316,
   "types": [
     {
       "type": "Property Violations",
-      "count": 429,
-      "medianDays": 49,
-      "closedSample": 171,
+      "count": 428,
+      "medianDays": 49.5,
+      "closedSample": 170,
       "cityMedianDays": 12
     },
     {
@@ -37,9 +37,9 @@
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 212,
+      "count": 211,
       "medianDays": 1,
-      "closedSample": 209,
+      "closedSample": 208,
       "cityMedianDays": 1
     },
     {
@@ -58,9 +58,9 @@
     },
     {
       "type": "Trash Cart Program",
-      "count": 78,
+      "count": 77,
       "medianDays": 10,
-      "closedSample": 58,
+      "closedSample": 57,
       "cityMedianDays": 8
     },
     {
@@ -410,16 +410,16 @@
   ],
   "channels": [
     {
-      "name": "Phone",
-      "count": 954
-    },
-    {
       "name": "Other / not specified",
       "count": 428
     },
     {
       "name": "Mobile app",
       "count": 770
+    },
+    {
+      "name": "Phone",
+      "count": 951
     }
   ],
   "stuck": [

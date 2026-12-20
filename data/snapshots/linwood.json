@@ -1,18 +1,18 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-19T15:57:11.794Z",
+  "generatedAt": "2026-12-20T16:13:48.564Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3638,
-  "requests30": 198,
-  "requests90": 691,
+  "total": 3637,
+  "requests30": 190,
+  "requests90": 683,
   "counts": {
     "open": 623,
-    "resolved": 2796,
+    "resolved": 2795,
     "canceled": 219
   },
-  "openOver60": 485,
+  "openOver60": 489,
   "types": [
     {
       "type": "Property Violations",
@@ -37,9 +37,9 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 386,
+      "count": 385,
       "medianDays": 6,
-      "closedSample": 356,
+      "closedSample": 355,
       "cityMedianDays": 6
     },
     {
@@ -446,7 +446,7 @@
   "channels": [
     {
       "name": "Other / not specified",
-      "count": 809
+      "count": 808
     },
     {
       "name": "Phone",

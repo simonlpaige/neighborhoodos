@@ -1,31 +1,31 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "sourceMax": "2026-12-14",
-  "generatedAt": "2026-12-19T15:57:13.515Z",
+  "generatedAt": "2026-12-20T16:13:50.694Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1111,
-  "requests30": 63,
-  "requests90": 215,
+  "total": 1107,
+  "requests30": 56,
+  "requests90": 211,
   "counts": {
     "open": 174,
-    "resolved": 891,
+    "resolved": 887,
     "canceled": 46
   },
-  "openOver60": 132,
+  "openOver60": 133,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 218,
+      "count": 215,
       "medianDays": 1,
-      "closedSample": 213,
+      "closedSample": 210,
       "cityMedianDays": 1
     },
     {
       "type": "Animal Services",
-      "count": 198,
+      "count": 197,
       "medianDays": 1,
-      "closedSample": 149,
+      "closedSample": 148,
       "cityMedianDays": 0
     },
     {
@@ -403,12 +403,12 @@
   ],
   "channels": [
     {
-      "name": "Mobile app",
-      "count": 272
+      "name": "Phone",
+      "count": 634
     },
     {
-      "name": "Phone",
-      "count": 636
+      "name": "Mobile app",
+      "count": 270
     },
     {
       "name": "Other / not specified",
