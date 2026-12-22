@@ -1,19 +1,19 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "source": "w8jz-wjgn",
-  "sourceMax": "2026-12-14",
-  "sourceUpdated": "2026-12-15",
+  "sourceMax": "2026-12-22",
+  "sourceUpdated": "2026-12-22",
   "parcelSource": "6g4y-sh3m",
   "parcelUpdated": "2023-12-30",
   "window": "Unique building permits issued in the trailing 365 days; not applications or all trade permits.",
-  "total": 18,
-  "issued30": 1,
-  "issued90": 4,
+  "total": 19,
+  "issued30": 2,
+  "issued90": 5,
   "byType": [
     {
       "type": "Residential",
-      "count": 13
+      "count": 14
     },
     {
       "type": "Commercial",
@@ -21,6 +21,13 @@
     }
   ],
   "recent": [
+    {
+      "number": "CPBR-2026-03147",
+      "issued": "2026-12-21",
+      "type": "Residential building",
+      "block": "6000 block of E Red Bridge Rd",
+      "status": "issued"
+    },
     {
       "number": "CPBC-2026-01259",
       "issued": "2026-12-04",
@@ -117,13 +124,6 @@
       "issued": "2026-04-27",
       "type": "Commercial building",
       "block": "10400 block of Blue Ridge Blvd",
-      "status": "issued"
-    },
-    {
-      "number": "CPBC-2026-00171",
-      "issued": "2026-03-05",
-      "type": "Commercial building",
-      "block": "5300 block of Longview Rd",
       "status": "issued"
     }
   ],

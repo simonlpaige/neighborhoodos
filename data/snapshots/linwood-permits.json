@@ -1,19 +1,19 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "source": "w8jz-wjgn",
-  "sourceMax": "2026-12-14",
-  "sourceUpdated": "2026-12-15",
+  "sourceMax": "2026-12-22",
+  "sourceUpdated": "2026-12-22",
   "parcelSource": "6g4y-sh3m",
   "parcelUpdated": "2023-12-30",
   "window": "Unique building permits issued in the trailing 365 days; not applications or all trade permits.",
-  "total": 84,
-  "issued30": 4,
-  "issued90": 43,
+  "total": 85,
+  "issued30": 5,
+  "issued90": 44,
   "byType": [
     {
       "type": "Residential",
-      "count": 45
+      "count": 46
     },
     {
       "type": "Commercial",
@@ -21,6 +21,13 @@
     }
   ],
   "recent": [
+    {
+      "number": "CPBR-2026-03067",
+      "issued": "2026-12-19",
+      "type": "Residential building",
+      "block": "4300 block of Flora Ave",
+      "status": "issued"
+    },
     {
       "number": "CPBC-2026-00802",
       "issued": "2026-12-11",
@@ -117,13 +124,6 @@
       "issued": "2026-11-03",
       "type": "Residential building",
       "block": "4000 block of Euclid Ave",
-      "status": "issued"
-    },
-    {
-      "number": "CPBR-2026-02602",
-      "issued": "2026-10-19",
-      "type": "Residential building",
-      "block": "2900 block of Park Ave",
       "status": "issued"
     }
   ],

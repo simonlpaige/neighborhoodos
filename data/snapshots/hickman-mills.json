@@ -1,8 +1,8 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-21T20:19:53.160Z",
+  "generatedAt": "2026-12-22T18:02:07.120Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
   "total": 1127,
   "requests30": 74,
@@ -12,7 +12,7 @@
     "resolved": 911,
     "canceled": 46
   },
-  "openOver60": 135,
+  "openOver60": 137,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
@@ -96,7 +96,7 @@
       "count": 21,
       "medianDays": 7.5,
       "closedSample": 16,
-      "cityMedianDays": 9
+      "cityMedianDays": 8.5
     },
     {
       "type": "Zoning and Permits",

@@ -1,26 +1,40 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "source": "w8jz-wjgn",
-  "sourceMax": "2026-12-14",
-  "sourceUpdated": "2026-12-15",
+  "sourceMax": "2026-12-22",
+  "sourceUpdated": "2026-12-22",
   "parcelSource": "6g4y-sh3m",
   "parcelUpdated": "2023-12-30",
   "window": "Unique building permits issued in the trailing 365 days; not applications or all trade permits.",
-  "total": 34,
-  "issued30": 0,
-  "issued90": 5,
+  "total": 36,
+  "issued30": 2,
+  "issued90": 7,
   "byType": [
     {
       "type": "Residential",
-      "count": 22
+      "count": 23
     },
     {
       "type": "Commercial",
-      "count": 12
+      "count": 13
     }
   ],
   "recent": [
+    {
+      "number": "CPBC-2026-01333",
+      "issued": "2026-12-18",
+      "type": "Commercial building",
+      "block": "4100 block of E 12th St",
+      "status": "issued"
+    },
+    {
+      "number": "CPBR-2026-03095",
+      "issued": "2026-12-15",
+      "type": "Residential building",
+      "block": "3800 block of E 12th Ter",
+      "status": "issued"
+    },
     {
       "number": "CPBC-2026-01170",
       "issued": "2026-11-16",
@@ -110,20 +124,6 @@
       "issued": "2026-07-16",
       "type": "Residential building",
       "block": "1400 block of Askew Ave",
-      "status": "issued"
-    },
-    {
-      "number": "CPBR-2026-01631",
-      "issued": "2026-07-10",
-      "type": "Residential building",
-      "block": "3200 block of E 11th St",
-      "status": "issued"
-    },
-    {
-      "number": "CPBR-2026-01634",
-      "issued": "2026-07-10",
-      "type": "Residential building",
-      "block": "3200 block of E 11th St",
       "status": "issued"
     }
   ],

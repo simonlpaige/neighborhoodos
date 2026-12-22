@@ -1,31 +1,31 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-21T20:19:51.640Z",
+  "generatedAt": "2026-12-22T18:02:04.863Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3685,
-  "requests30": 240,
-  "requests90": 726,
+  "total": 3682,
+  "requests30": 238,
+  "requests90": 718,
   "counts": {
     "open": 618,
-    "resolved": 2849,
+    "resolved": 2846,
     "canceled": 218
   },
   "openOver60": 489,
   "types": [
     {
       "type": "Property Violations",
-      "count": 859,
+      "count": 858,
       "medianDays": 11,
-      "closedSample": 398,
+      "closedSample": 397,
       "cityMedianDays": 12
     },
     {
       "type": "Animal Services",
-      "count": 521,
+      "count": 520,
       "medianDays": 0,
-      "closedSample": 406,
+      "closedSample": 405,
       "cityMedianDays": 0
     },
     {
@@ -44,9 +44,9 @@
     },
     {
       "type": "Water Service",
-      "count": 151,
+      "count": 150,
       "medianDays": 2,
-      "closedSample": 144,
+      "closedSample": 143,
       "cityMedianDays": 2
     },
     {
@@ -54,7 +54,7 @@
       "count": 121,
       "medianDays": 8,
       "closedSample": 98,
-      "cityMedianDays": 9
+      "cityMedianDays": 8.5
     },
     {
       "type": "Trees City Row",
@@ -446,15 +446,15 @@
   "channels": [
     {
       "name": "Phone",
-      "count": 1992
-    },
-    {
-      "name": "Mobile app",
-      "count": 877
+      "count": 1990
     },
     {
       "name": "Other / not specified",
       "count": 816
+    },
+    {
+      "name": "Mobile app",
+      "count": 876
     }
   ],
   "stuck": [
