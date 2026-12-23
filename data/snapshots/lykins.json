@@ -1,16 +1,16 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-22T18:02:05.730Z",
+  "generatedAt": "2026-12-23T17:58:38.707Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2201,
-  "requests30": 179,
-  "requests90": 471,
+  "total": 2195,
+  "requests30": 175,
+  "requests90": 459,
   "counts": {
     "open": 406,
-    "resolved": 1640,
-    "canceled": 155
+    "resolved": 1636,
+    "canceled": 153
   },
   "openOver60": 320,
   "types": [
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 328,
+      "count": 326,
       "medianDays": 0,
-      "closedSample": 262,
+      "closedSample": 260,
       "cityMedianDays": 0
     },
     {
@@ -61,20 +61,20 @@
       "count": 80,
       "medianDays": 10,
       "closedSample": 64,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 8
     },
     {
       "type": "Vehicles and Parking",
-      "count": 69,
+      "count": 68,
       "medianDays": 6,
-      "closedSample": 64,
+      "closedSample": 63,
       "cityMedianDays": 6
     },
     {
       "type": "A Pothole",
-      "count": 63,
-      "medianDays": 3.5,
-      "closedSample": 54,
+      "count": 62,
+      "medianDays": 4,
+      "closedSample": 53,
       "cityMedianDays": 5
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "type": "Homeless Camp",
-      "count": 34,
+      "count": 32,
       "medianDays": 9,
       "closedSample": 9,
       "cityMedianDays": 6
@@ -208,7 +208,7 @@
       "count": 10,
       "medianDays": 3,
       "closedSample": 5,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 8
     },
     {
       "type": "Food Safety",
@@ -417,16 +417,16 @@
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 439
-    },
-    {
       "name": "Mobile app",
-      "count": 790
+      "count": 786
     },
     {
       "name": "Phone",
-      "count": 972
+      "count": 971
+    },
+    {
+      "name": "Other / not specified",
+      "count": 438
     }
   ],
   "stuck": [

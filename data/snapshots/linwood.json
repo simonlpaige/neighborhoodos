@@ -1,15 +1,15 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-22T18:02:04.863Z",
+  "generatedAt": "2026-12-23T17:58:37.600Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3682,
-  "requests30": 238,
-  "requests90": 718,
+  "total": 3666,
+  "requests30": 233,
+  "requests90": 711,
   "counts": {
-    "open": 618,
-    "resolved": 2846,
+    "open": 617,
+    "resolved": 2831,
     "canceled": 218
   },
   "openOver60": 489,
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 520,
+      "count": 515,
       "medianDays": 0,
-      "closedSample": 405,
+      "closedSample": 400,
       "cityMedianDays": 0
     },
     {
@@ -37,24 +37,24 @@
     },
     {
       "type": "Illegal Dumping",
-      "count": 391,
+      "count": 390,
       "medianDays": 6,
-      "closedSample": 362,
+      "closedSample": 361,
       "cityMedianDays": 6
     },
     {
       "type": "Water Service",
-      "count": 150,
+      "count": 148,
       "medianDays": 2,
-      "closedSample": 143,
+      "closedSample": 141,
       "cityMedianDays": 2
     },
     {
       "type": "Trash Cart Program",
-      "count": 121,
+      "count": 119,
       "medianDays": 8,
-      "closedSample": 98,
-      "cityMedianDays": 8.5
+      "closedSample": 96,
+      "cityMedianDays": 8
     },
     {
       "type": "Trees City Row",
@@ -79,9 +79,9 @@
     },
     {
       "type": "Sewer and Stormwater",
-      "count": 102,
+      "count": 101,
       "medianDays": 2,
-      "closedSample": 98,
+      "closedSample": 97,
       "cityMedianDays": 4
     },
     {
@@ -93,9 +93,9 @@
     },
     {
       "type": "Recycling Cart Program",
-      "count": 88,
-      "medianDays": 10,
-      "closedSample": 75,
+      "count": 86,
+      "medianDays": 11,
+      "closedSample": 73,
       "cityMedianDays": 11
     },
     {
@@ -149,9 +149,9 @@
     },
     {
       "type": "Traffic Signs and Street Markings",
-      "count": 32,
+      "count": 31,
       "medianDays": 5,
-      "closedSample": 24,
+      "closedSample": 23,
       "cityMedianDays": 3
     },
     {
@@ -190,18 +190,18 @@
       "cityMedianDays": 6
     },
     {
-      "type": "Dangerous Buildings",
-      "count": 22,
-      "medianDays": 0,
-      "closedSample": 4,
-      "cityMedianDays": 32
-    },
-    {
       "type": "Food Safety",
       "count": 22,
       "medianDays": 2,
       "closedSample": 22,
       "cityMedianDays": 2
+    },
+    {
+      "type": "Dangerous Buildings",
+      "count": 21,
+      "medianDays": 0,
+      "closedSample": 4,
+      "cityMedianDays": 32
     },
     {
       "type": "Street Cleaning / Sweeping",
@@ -212,9 +212,9 @@
     },
     {
       "type": "Traffic Calming or Concerns",
-      "count": 13,
+      "count": 12,
       "medianDays": 2,
-      "closedSample": 11,
+      "closedSample": 10,
       "cityMedianDays": 3
     },
     {
@@ -243,7 +243,7 @@
       "count": 7,
       "medianDays": 1,
       "closedSample": 5,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 8
     },
     {
       "type": "Snow",
@@ -445,12 +445,12 @@
   ],
   "channels": [
     {
-      "name": "Phone",
-      "count": 1990
+      "name": "Other / not specified",
+      "count": 813
     },
     {
-      "name": "Other / not specified",
-      "count": 816
+      "name": "Phone",
+      "count": 1977
     },
     {
       "name": "Mobile app",

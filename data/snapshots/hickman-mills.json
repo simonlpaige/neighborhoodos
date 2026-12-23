@@ -1,31 +1,31 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-22T18:02:07.120Z",
+  "generatedAt": "2026-12-23T17:58:39.435Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1127,
-  "requests30": 74,
-  "requests90": 229,
+  "total": 1121,
+  "requests30": 71,
+  "requests90": 223,
   "counts": {
     "open": 170,
-    "resolved": 911,
+    "resolved": 905,
     "canceled": 46
   },
   "openOver60": 137,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 217,
+      "count": 213,
       "medianDays": 1,
-      "closedSample": 213,
+      "closedSample": 209,
       "cityMedianDays": 1
     },
     {
       "type": "Animal Services",
-      "count": 201,
+      "count": 200,
       "medianDays": 1,
-      "closedSample": 157,
+      "closedSample": 156,
       "cityMedianDays": 0
     },
     {
@@ -44,9 +44,9 @@
     },
     {
       "type": "Healthy Homes",
-      "count": 54,
-      "medianDays": 10.5,
-      "closedSample": 54,
+      "count": 53,
+      "medianDays": 11,
+      "closedSample": 53,
       "cityMedianDays": 10
     },
     {
@@ -96,7 +96,7 @@
       "count": 21,
       "medianDays": 7.5,
       "closedSample": 16,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 8
     },
     {
       "type": "Zoning and Permits",
@@ -264,7 +264,7 @@
       "count": 1,
       "medianDays": null,
       "closedSample": 0,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 8
     }
   ],
   "trend": [
@@ -403,16 +403,16 @@
   ],
   "channels": [
     {
+      "name": "Other / not specified",
+      "count": 207
+    },
+    {
       "name": "Phone",
-      "count": 645
+      "count": 642
     },
     {
       "name": "Mobile app",
-      "count": 274
-    },
-    {
-      "name": "Other / not specified",
-      "count": 208
+      "count": 272
     }
   ],
   "stuck": [
