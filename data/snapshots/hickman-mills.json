@@ -1,15 +1,15 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-23T17:58:39.435Z",
+  "generatedAt": "2026-12-24T17:50:03.691Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1121,
-  "requests30": 71,
-  "requests90": 223,
+  "total": 1116,
+  "requests30": 63,
+  "requests90": 217,
   "counts": {
     "open": 170,
-    "resolved": 905,
+    "resolved": 900,
     "canceled": 46
   },
   "openOver60": 137,
@@ -30,9 +30,9 @@
     },
     {
       "type": "Property Violations",
-      "count": 147,
+      "count": 146,
       "medianDays": 6,
-      "closedSample": 49,
+      "closedSample": 48,
       "cityMedianDays": 12
     },
     {
@@ -43,18 +43,18 @@
       "cityMedianDays": 5
     },
     {
-      "type": "Healthy Homes",
-      "count": 53,
-      "medianDays": 11,
-      "closedSample": 53,
-      "cityMedianDays": 10
-    },
-    {
       "type": "Illegal Dumping",
       "count": 53,
       "medianDays": 4,
       "closedSample": 48,
       "cityMedianDays": 6
+    },
+    {
+      "type": "Healthy Homes",
+      "count": 52,
+      "medianDays": 11,
+      "closedSample": 52,
+      "cityMedianDays": 10
     },
     {
       "type": "Water Service",
@@ -78,13 +78,6 @@
       "cityMedianDays": 5
     },
     {
-      "type": "Solid Waste Services",
-      "count": 35,
-      "medianDays": 7,
-      "closedSample": 32,
-      "cityMedianDays": 5
-    },
-    {
       "type": "Street Maintenance",
       "count": 34,
       "medianDays": 6,
@@ -92,17 +85,24 @@
       "cityMedianDays": 18
     },
     {
+      "type": "Solid Waste Services",
+      "count": 34,
+      "medianDays": 7,
+      "closedSample": 31,
+      "cityMedianDays": 5
+    },
+    {
       "type": "Trash Cart Program",
       "count": 21,
       "medianDays": 7.5,
       "closedSample": 16,
-      "cityMedianDays": 8
+      "cityMedianDays": 8.5
     },
     {
       "type": "Zoning and Permits",
-      "count": 17,
+      "count": 16,
       "medianDays": 7,
-      "closedSample": 9,
+      "closedSample": 8,
       "cityMedianDays": 20
     },
     {
@@ -225,13 +225,6 @@
       "cityMedianDays": 1
     },
     {
-      "type": "Dangerous Buildings",
-      "count": 3,
-      "medianDays": 99.5,
-      "closedSample": 2,
-      "cityMedianDays": 32
-    },
-    {
       "type": "Parks and Recreation",
       "count": 3,
       "medianDays": 34,
@@ -244,6 +237,13 @@
       "medianDays": 1.5,
       "closedSample": 2,
       "cityMedianDays": 2
+    },
+    {
+      "type": "Dangerous Buildings",
+      "count": 2,
+      "medianDays": 0,
+      "closedSample": 1,
+      "cityMedianDays": 31.5
     },
     {
       "type": "Public Safety",
@@ -276,7 +276,7 @@
         "Animal Services": 10,
         "Property Violations": 4,
         "A Pothole": 7,
-        "Healthy Homes": 7
+        "Illegal Dumping": 2
       }
     },
     {
@@ -287,7 +287,7 @@
         "Animal Services": 14,
         "Property Violations": 11,
         "A Pothole": 8,
-        "Healthy Homes": 2
+        "Illegal Dumping": 4
       }
     },
     {
@@ -298,7 +298,7 @@
         "Animal Services": 27,
         "Property Violations": 10,
         "A Pothole": 11,
-        "Healthy Homes": 2
+        "Illegal Dumping": 7
       }
     },
     {
@@ -309,7 +309,7 @@
         "Animal Services": 23,
         "Property Violations": 10,
         "A Pothole": 10,
-        "Healthy Homes": 5
+        "Illegal Dumping": 14
       }
     },
     {
@@ -320,7 +320,7 @@
         "Animal Services": 15,
         "Property Violations": 9,
         "A Pothole": 6,
-        "Healthy Homes": 5
+        "Illegal Dumping": 2
       }
     },
     {
@@ -331,7 +331,7 @@
         "Animal Services": 18,
         "Property Violations": 22,
         "A Pothole": 4,
-        "Healthy Homes": 8
+        "Illegal Dumping": 2
       }
     },
     {
@@ -342,7 +342,7 @@
         "Animal Services": 16,
         "Property Violations": 23,
         "A Pothole": 4,
-        "Healthy Homes": 5
+        "Illegal Dumping": 3
       }
     },
     {
@@ -353,7 +353,7 @@
         "Animal Services": 22,
         "Property Violations": 15,
         "A Pothole": 4,
-        "Healthy Homes": 2
+        "Illegal Dumping": 3
       }
     },
     {
@@ -364,7 +364,7 @@
         "Animal Services": 7,
         "Property Violations": 19,
         "A Pothole": 4,
-        "Healthy Homes": 7
+        "Illegal Dumping": 4
       }
     },
     {
@@ -375,7 +375,7 @@
         "Animal Services": 16,
         "Property Violations": 6,
         "A Pothole": 3,
-        "Healthy Homes": 6
+        "Illegal Dumping": 0
       }
     },
     {
@@ -386,7 +386,7 @@
         "Animal Services": 13,
         "Property Violations": 7,
         "A Pothole": 5,
-        "Healthy Homes": 2
+        "Illegal Dumping": 8
       }
     },
     {
@@ -397,18 +397,18 @@
         "Animal Services": 13,
         "Property Violations": 9,
         "A Pothole": 1,
-        "Healthy Homes": 1
+        "Illegal Dumping": 4
       }
     }
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 207
+      "name": "Phone",
+      "count": 640
     },
     {
-      "name": "Phone",
-      "count": 642
+      "name": "Other / not specified",
+      "count": 204
     },
     {
       "name": "Mobile app",

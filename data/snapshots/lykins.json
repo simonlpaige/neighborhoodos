@@ -1,18 +1,18 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-23T17:58:38.707Z",
+  "generatedAt": "2026-12-24T17:50:02.259Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 2195,
-  "requests30": 175,
-  "requests90": 459,
+  "total": 2189,
+  "requests30": 170,
+  "requests90": 455,
   "counts": {
     "open": 406,
-    "resolved": 1636,
-    "canceled": 153
+    "resolved": 1631,
+    "canceled": 152
   },
-  "openOver60": 320,
+  "openOver60": 321,
   "types": [
     {
       "type": "Property Violations",
@@ -23,7 +23,7 @@
     },
     {
       "type": "Animal Services",
-      "count": 326,
+      "count": 325,
       "medianDays": 0,
       "closedSample": 260,
       "cityMedianDays": 0
@@ -44,9 +44,9 @@
     },
     {
       "type": "Trees City Row",
-      "count": 98,
-      "medianDays": 3.5,
-      "closedSample": 78,
+      "count": 97,
+      "medianDays": 3,
+      "closedSample": 77,
       "cityMedianDays": 5
     },
     {
@@ -58,10 +58,10 @@
     },
     {
       "type": "Trash Cart Program",
-      "count": 80,
+      "count": 77,
       "medianDays": 10,
-      "closedSample": 64,
-      "cityMedianDays": 8
+      "closedSample": 61,
+      "cityMedianDays": 8.5
     },
     {
       "type": "Vehicles and Parking",
@@ -114,9 +114,9 @@
     },
     {
       "type": "Health Code Violations",
-      "count": 29,
+      "count": 28,
       "medianDays": 3,
-      "closedSample": 26,
+      "closedSample": 25,
       "cityMedianDays": 2
     },
     {
@@ -180,7 +180,7 @@
       "count": 13,
       "medianDays": 86.5,
       "closedSample": 4,
-      "cityMedianDays": 32
+      "cityMedianDays": 31.5
     },
     {
       "type": "Street Cleaning / Sweeping",
@@ -257,7 +257,7 @@
       "count": 1,
       "medianDays": 17,
       "closedSample": 1,
-      "cityMedianDays": 12.5
+      "cityMedianDays": 12
     },
     {
       "type": "Brush Special Collection Appointment Request",
@@ -417,16 +417,16 @@
   ],
   "channels": [
     {
-      "name": "Mobile app",
-      "count": 786
+      "name": "Phone",
+      "count": 968
     },
     {
-      "name": "Phone",
-      "count": 971
+      "name": "Mobile app",
+      "count": 784
     },
     {
       "name": "Other / not specified",
-      "count": 438
+      "count": 437
     }
   ],
   "stuck": [

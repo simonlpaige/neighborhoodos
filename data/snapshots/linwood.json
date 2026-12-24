@@ -1,38 +1,38 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-23T17:58:37.600Z",
+  "generatedAt": "2026-12-24T17:49:59.039Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3666,
-  "requests30": 233,
-  "requests90": 711,
+  "total": 3653,
+  "requests30": 212,
+  "requests90": 696,
   "counts": {
     "open": 617,
-    "resolved": 2831,
-    "canceled": 218
+    "resolved": 2819,
+    "canceled": 217
   },
-  "openOver60": 489,
+  "openOver60": 491,
   "types": [
     {
       "type": "Property Violations",
-      "count": 858,
+      "count": 856,
       "medianDays": 11,
-      "closedSample": 397,
+      "closedSample": 395,
       "cityMedianDays": 12
     },
     {
       "type": "Animal Services",
-      "count": 515,
+      "count": 513,
       "medianDays": 0,
-      "closedSample": 400,
+      "closedSample": 398,
       "cityMedianDays": 0
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 402,
+      "count": 400,
       "medianDays": 1,
-      "closedSample": 399,
+      "closedSample": 397,
       "cityMedianDays": 1
     },
     {
@@ -54,7 +54,7 @@
       "count": 119,
       "medianDays": 8,
       "closedSample": 96,
-      "cityMedianDays": 8
+      "cityMedianDays": 8.5
     },
     {
       "type": "Trees City Row",
@@ -93,16 +93,16 @@
     },
     {
       "type": "Recycling Cart Program",
-      "count": 86,
+      "count": 85,
       "medianDays": 11,
-      "closedSample": 73,
+      "closedSample": 72,
       "cityMedianDays": 11
     },
     {
       "type": "A Pothole",
-      "count": 71,
-      "medianDays": 4,
-      "closedSample": 61,
+      "count": 70,
+      "medianDays": 3.5,
+      "closedSample": 60,
       "cityMedianDays": 5
     },
     {
@@ -155,13 +155,6 @@
       "cityMedianDays": 3
     },
     {
-      "type": "Health Code Violations",
-      "count": 30,
-      "medianDays": 3,
-      "closedSample": 30,
-      "cityMedianDays": 2
-    },
-    {
       "type": "Right-of-Way / Inspections",
       "count": 30,
       "medianDays": 6,
@@ -169,17 +162,24 @@
       "cityMedianDays": 7
     },
     {
+      "type": "Health Code Violations",
+      "count": 29,
+      "medianDays": 3,
+      "closedSample": 29,
+      "cityMedianDays": 2
+    },
+    {
       "type": "Homeless Camp",
-      "count": 27,
-      "medianDays": 11,
-      "closedSample": 14,
+      "count": 24,
+      "medianDays": 6,
+      "closedSample": 12,
       "cityMedianDays": 6
     },
     {
       "type": "Streetlights",
-      "count": 24,
+      "count": 23,
       "medianDays": 1,
-      "closedSample": 24,
+      "closedSample": 23,
       "cityMedianDays": 1
     },
     {
@@ -201,7 +201,7 @@
       "count": 21,
       "medianDays": 0,
       "closedSample": 4,
-      "cityMedianDays": 32
+      "cityMedianDays": 31.5
     },
     {
       "type": "Street Cleaning / Sweeping",
@@ -278,7 +278,7 @@
       "count": 2,
       "medianDays": 0,
       "closedSample": 2,
-      "cityMedianDays": 12.5
+      "cityMedianDays": 12
     },
     {
       "type": "Contract and Labor Violations",
@@ -446,15 +446,15 @@
   "channels": [
     {
       "name": "Other / not specified",
-      "count": 813
+      "count": 809
     },
     {
       "name": "Phone",
-      "count": 1977
+      "count": 1969
     },
     {
       "name": "Mobile app",
-      "count": 876
+      "count": 875
     }
   ],
   "stuck": [
