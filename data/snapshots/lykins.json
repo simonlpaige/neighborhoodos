@@ -1,12 +1,12 @@
 {
   "area": "lykins",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-24T17:50:02.259Z",
+  "generatedAt": "2026-12-25T17:51:04.053Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
   "total": 2189,
-  "requests30": 170,
-  "requests90": 455,
+  "requests30": 163,
+  "requests90": 454,
   "counts": {
     "open": 406,
     "resolved": 1631,
@@ -61,7 +61,7 @@
       "count": 77,
       "medianDays": 10,
       "closedSample": 61,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 9
     },
     {
       "type": "Vehicles and Parking",

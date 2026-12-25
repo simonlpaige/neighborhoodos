@@ -1,18 +1,18 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-24T17:49:59.039Z",
+  "generatedAt": "2026-12-25T17:51:01.322Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 3653,
-  "requests30": 212,
-  "requests90": 696,
+  "total": 3647,
+  "requests30": 199,
+  "requests90": 689,
   "counts": {
     "open": 617,
-    "resolved": 2819,
+    "resolved": 2813,
     "canceled": 217
   },
-  "openOver60": 491,
+  "openOver60": 492,
   "types": [
     {
       "type": "Property Violations",
@@ -23,16 +23,16 @@
     },
     {
       "type": "Animal Services",
-      "count": 513,
+      "count": 512,
       "medianDays": 0,
-      "closedSample": 398,
+      "closedSample": 397,
       "cityMedianDays": 0
     },
     {
       "type": "Trash  Recycling  Bulky Services",
-      "count": 400,
+      "count": 399,
       "medianDays": 1,
-      "closedSample": 397,
+      "closedSample": 396,
       "cityMedianDays": 1
     },
     {
@@ -54,7 +54,7 @@
       "count": 119,
       "medianDays": 8,
       "closedSample": 96,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 9
     },
     {
       "type": "Trees City Row",
@@ -79,9 +79,9 @@
     },
     {
       "type": "Sewer and Stormwater",
-      "count": 101,
+      "count": 100,
       "medianDays": 2,
-      "closedSample": 97,
+      "closedSample": 96,
       "cityMedianDays": 4
     },
     {
@@ -100,16 +100,16 @@
     },
     {
       "type": "A Pothole",
-      "count": 70,
-      "medianDays": 3.5,
-      "closedSample": 60,
+      "count": 69,
+      "medianDays": 3,
+      "closedSample": 59,
       "cityMedianDays": 5
     },
     {
       "type": "Traffic Signals",
-      "count": 67,
+      "count": 66,
       "medianDays": 1,
-      "closedSample": 62,
+      "closedSample": 61,
       "cityMedianDays": 1
     },
     {
@@ -205,9 +205,9 @@
     },
     {
       "type": "Street Cleaning / Sweeping",
-      "count": 20,
-      "medianDays": 46,
-      "closedSample": 15,
+      "count": 19,
+      "medianDays": 33.5,
+      "closedSample": 14,
       "cityMedianDays": 22
     },
     {
@@ -445,16 +445,16 @@
   ],
   "channels": [
     {
-      "name": "Other / not specified",
-      "count": 809
+      "name": "Mobile app",
+      "count": 875
     },
     {
       "name": "Phone",
-      "count": 1969
+      "count": 1965
     },
     {
-      "name": "Mobile app",
-      "count": 875
+      "name": "Other / not specified",
+      "count": 807
     }
   ],
   "stuck": [

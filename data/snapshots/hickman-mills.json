@@ -1,18 +1,18 @@
 {
   "area": "hickman-mills",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-24T17:50:03.691Z",
+  "generatedAt": "2026-12-25T17:51:04.920Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
-  "total": 1116,
-  "requests30": 63,
-  "requests90": 217,
+  "total": 1113,
+  "requests30": 62,
+  "requests90": 216,
   "counts": {
     "open": 170,
-    "resolved": 900,
+    "resolved": 897,
     "canceled": 46
   },
-  "openOver60": 137,
+  "openOver60": 138,
   "types": [
     {
       "type": "Trash  Recycling  Bulky Services",
@@ -23,9 +23,9 @@
     },
     {
       "type": "Animal Services",
-      "count": 200,
+      "count": 199,
       "medianDays": 1,
-      "closedSample": 156,
+      "closedSample": 155,
       "cityMedianDays": 0
     },
     {
@@ -37,9 +37,9 @@
     },
     {
       "type": "A Pothole",
-      "count": 69,
-      "medianDays": 6.5,
-      "closedSample": 68,
+      "count": 68,
+      "medianDays": 6,
+      "closedSample": 67,
       "cityMedianDays": 5
     },
     {
@@ -58,9 +58,9 @@
     },
     {
       "type": "Water Service",
-      "count": 46,
-      "medianDays": 3,
-      "closedSample": 43,
+      "count": 45,
+      "medianDays": 2.5,
+      "closedSample": 42,
       "cityMedianDays": 2
     },
     {
@@ -96,7 +96,7 @@
       "count": 21,
       "medianDays": 7.5,
       "closedSample": 16,
-      "cityMedianDays": 8.5
+      "cityMedianDays": 9
     },
     {
       "type": "Zoning and Permits",
@@ -403,12 +403,12 @@
   ],
   "channels": [
     {
-      "name": "Phone",
-      "count": 640
-    },
-    {
       "name": "Other / not specified",
       "count": 204
+    },
+    {
+      "name": "Phone",
+      "count": 637
     },
     {
       "name": "Mobile app",
