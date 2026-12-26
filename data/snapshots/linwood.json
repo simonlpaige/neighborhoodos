@@ -1,18 +1,18 @@
 {
   "area": "linwood",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "sourceMax": "2026-12-21",
-  "generatedAt": "2026-12-25T17:51:01.322Z",
+  "generatedAt": "2026-12-26T16:53:46.208Z",
   "window": "Requests opened in the trailing 365 days; final trend month is partial.",
   "total": 3647,
-  "requests30": 199,
-  "requests90": 689,
+  "requests30": 198,
+  "requests90": 687,
   "counts": {
     "open": 617,
     "resolved": 2813,
     "canceled": 217
   },
-  "openOver60": 492,
+  "openOver60": 496,
   "types": [
     {
       "type": "Property Violations",
