@@ -1,8 +1,9 @@
 import {refreshPermits} from './permits.mjs';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {summarize,monthlyHistory} from './civic-data.mjs';
+import {fetchWithRetry} from './fetch-retry.mjs';
 const base='https://data.kcmo.org/resource/';
-async function query(id,params){const u=new URL(base+id+'.json');for(const [k,v] of Object.entries(params))u.searchParams.set('$'+k,v);const r=await fetch(u,{signal:AbortSignal.timeout(60000)});if(!r.ok)throw Error(`${id}: ${r.status} ${await r.text()}`);return r.json();}
+async function query(id,params){const u=new URL(base+id+'.json');for(const [k,v] of Object.entries(params))u.searchParams.set('$'+k,v);const r=await fetchWithRetry(u);if(!r.ok)throw Error(`${id}: ${r.status} ${await r.text()}`);return r.json();}
 async function all(id,params){let rows=[];for(let offset=0;;offset+=10000){const page=await query(id,{...params,limit:10000,offset});rows.push(...page);if(page.length<10000)break;if(offset>=200000)throw Error('Unexpected row limit; refusing partial snapshot');}return rows;}
 const config=JSON.parse(await readFile('data/neighborhoods.json','utf8'));
 const borders=await all('vq6h-tqrf',{select:'nbhname,nbhid,the_geom',order:'nbhid'});

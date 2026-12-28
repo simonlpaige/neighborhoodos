@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {fetchWithRetry} from '../scripts/fetch-retry.mjs';
+const url='https://data.example.org/resource/x.json';
+const opts=f=>({fetchImpl:f,sleep:async()=>{},timeoutMs:1000});
+const timeout=()=>Object.assign(new Error('aborted'),{name:'TimeoutError'});
+test('a timeout followed by an answer succeeds',async()=>{let n=0;const r=await fetchWithRetry(url,opts(async()=>{if(++n<3)throw timeout();return {ok:true,status:200};}));assert.equal(r.status,200);assert.equal(n,3);});
+test('a 503 is retried and the last answer is returned',async()=>{let n=0;const r=await fetchWithRetry(url,opts(async()=>{n++;return {ok:false,status:503};}));assert.equal(r.status,503);assert.equal(n,3);});
+test('a 400 is not retried',async()=>{let n=0;const r=await fetchWithRetry(url,opts(async()=>{n++;return {ok:false,status:400};}));assert.equal(r.status,400);assert.equal(n,1);});
+test('repeated timeouts still fail after the last attempt',async()=>{let n=0;await assert.rejects(fetchWithRetry(url,opts(async()=>{n++;throw timeout();})),{name:'TimeoutError'});assert.equal(n,3);});
+test('a programming error is not retried',async()=>{let n=0;await assert.rejects(fetchWithRetry(url,opts(async()=>{n++;throw new RangeError('bad');})),RangeError);assert.equal(n,1);});
